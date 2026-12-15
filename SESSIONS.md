@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (14), Abdul (Claude Code)
+- Done: ➜ Icons page: 80 icons + 7 status icons + 8 illustrations from the code's SVGs. Findings #15-16 added.
+- Next: Button structure map for approval, then atoms one by one (Button, Status Chip, Count Badge, Toggle, Checkbox, Tab...).
+
 ## 2026-12-15 (13), Abdul (Claude Code)
 - Done: Foundation checkpoint approved. Found the code's icon set: 91 custom SVG partials in `Views/FM/Shared/Icons/` (77 currentColor icons, 14 fixed-color illustrations) + 4 Font Awesome glyphs (xmark, chevron-down/up, plus).
 - Next: Abdul picks the icon set (recommended: the code's own icons, exact), then the ➜ Icons page.

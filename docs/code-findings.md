@@ -18,3 +18,5 @@ Decision (Abdul, 2026-12-15): the design system matches the code exactly for now
 | 12 | Size | Off-scale heights: `h-[26px]` (7 uses), `h-[30px]` (3) | Views/FM | use h-6 / h-8 |
 | 13 | Shell | Inside the shared filter, `.text-primary` is hardcoded `#7E89C1`, not a token | `fm-page.css` last rule | map to a token |
 | 14 | Shadow | One-off shadows: date-picker `0 10px 32px rgba(0,0,0,.18)`, table avatar `0 1px 4px rgba(16,30,54,.12)` | `date-picker.css`, `data-table.css` | use shadow-lg / shadow |
+| 15 | Icon color | `_PauseIcon` uses #3559E9; `_ActivateIcon` uses #1A7F4B / #E6F9F0: not in the palette | `Views/FM/Shared/Icons` | map to blue/info and green/success tokens |
+| 16 | Icon color | Status icons (Activate, Deactivate, DeleteModal, Information, WarningModal, Error, Success) and #F6F6F6 cut-outs use fixed hex, so they do not follow Dark mode | `Views/FM/Shared/Icons` | use `currentColor` or CSS variables |

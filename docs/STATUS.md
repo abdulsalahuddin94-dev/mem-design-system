@@ -5,7 +5,7 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. **Foundation approved (Abdul, 2026-12-15).** Next: icons. Waiting for Abdul: use the code's own 91 icons (+4 Font Awesome) or Lucide.
+Foundation. **Foundation approved (Abdul, 2026-12-15).** Icons done (➜ Icons). Next: components, starting with Button (waiting for Abdul to approve its structure map). Open: 3 icon colors not in the palette (findings #15).
 
 ## Standing rules
 - **Dark is the default mode (Abdul, 2026-12-15).** In the Semantic collection Dark is the first (default) mode and Light the second. Every component is designed, built and previewed in Dark; Light is only a mode switch inside the design. Doc pages show Dark first (left), Light next to it when useful.
@@ -25,6 +25,7 @@ Foundation. **Foundation approved (Abdul, 2026-12-15).** Next: icons. Waiting fo
 - [x] D8 Table 6 approved. Figma collection `Typography`: `font-family/sans` Be Vietnam Pro, `font-weight/light, normal, medium, semibold`, `font-size/*` + `line-height/*` for xs, sm, base, lg, xl, 2xl. No bold (not loaded). Added `font-size/body` 13 + `line-height/body` 19.5 (Bootstrap body default, Abdul: stay with the code; easy to remove later).
 - [x] D9 Table 7 approved. 12 text styles (`text-2xl/semibold` ... `text-xs/normal`, `body/normal`), each with family, weight, size and line height bound to Typography variables; 4 effect styles (`shadow/default, md, lg, topbar-dropdown`) with colors bound to alpha Primitives.
 - [x] ⭐Setup pages: ➜ Typography, ➜ Colors (Semantic Light / Dark + Primitives, 232 bound swatches), ➜ Shadows, ➜ Corner Radius & spacings, ➜ Code Findings (14 items). Audit: `audits/2026-12-15-foundation-audit.md`.
+- [x] ➜ Icons (Abdul chose the code's icons): 80 `Icon / <Name>` (77 from `Views/FM/Shared/Icons` + Font Awesome Xmark, Chevron Down, Chevron Up, Plus), color bound to `text/main-titles` (currentColor in code); 7 `Status Icon / <Name>` bound to Primitives (fixed colors in code); 8 `Illustration / <Name>` empty-state artwork with its own colors (not tokens, by design). Unmatched colors: Pause #3559E9, Activate #1A7F4B / #E6F9F0 (findings #15).
 - [x] Dark made the default mode: Semantic modes are now Dark, Light (values swapped and read back 70/70, doc frames re-pinned, Dark boards first).
 
 ## Waiting for Abdul (decisions)

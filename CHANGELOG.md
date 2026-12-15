@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Icons
+- Phase: Components (icons)
+- Tool: Claude Code (FigCli Yolo)
+- Figma: page ➜ Icons: 80 Icon, 7 Status Icon, 8 Illustration components from the code's SVGs and Font Awesome 6.
+- Storybook synced: no.
+
 ## 2026-12-15 Foundation checkpoint approved
 - Phase: Foundation
 - Tool: Claude Code

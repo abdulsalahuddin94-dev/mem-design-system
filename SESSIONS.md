@@ -2,6 +2,16 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (25), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
+- 5 more Form Elements from the PM filter flow, audit 0 raw, status `review` (drawers opened on staging only to look; nothing applied or saved):
+  - #37 Search Input (➜ Inputs): Size Default 38 (drawers) / Large 46 (toolbar) x Placeholder / Filled.
+  - #33 Date Input (➜ Inputs): Schedule Date drawer field, label 12 / 18 600, calendar icon.
+  - #34 Date Picker + Date Picker Day (new page ➜ Date Picker): from the FM Create page custom picker (PM uses the native one). Day states Default / Hover / Today / Selected / Disabled / Outside.
+  - #41 Filter Drawer + Filter Drawer Row and #42 Nested Filter Drawer (Content Options / Date Range) (new page ➜ Filter Drawer).
+- Icons: Chevron Left, Search. Tokens: 12 Semantic (drawer, back link, filter item, picker), 5 primitives, font-size/picker 15, text styles drawer-title, picker/title, label/semibold, effect shadow/popover.
+- Fix: Text / Select / Date Input variants now hug (64) after the label grew to 18.
+- Note: an empty page named "-" (2nd in the page list) appeared in the file this session; not removed.
+
 ## 2026-12-15 (24), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
 - Lane B started, 5 Form Elements, audit 0 raw, status `review`, new pages under ⭐Form Elements:
   - #7 Checkbox (➜ Checkbox): measured in the PM Sectors filter panel (opened only to look). Checked x Default / Focus / Disabled.

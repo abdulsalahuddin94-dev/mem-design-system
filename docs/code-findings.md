@@ -62,3 +62,5 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - Light title color #2E303E differs from the emphasis token #2C2E3C (W5).
 - Inputs and selects: no focus style (border and shadow unchanged) and no disabled style. Light input border stays #333547 (dark). Checked checkbox in Dark keeps the dark box with only an indigo border.
 - Radios: FM Form settings use native radios (accent-color #DEC9FF) instead of the Bootstrap .form-check-input used by PM checkboxes. No switch on any staging page.
+- Filter drawers: back chevron is green (#7ADC9E / #7CBAAC, .btn-link), outside the indigo theme. Search input borders differ: icon part #333547, input #7A7D8C. Drawer radius 15 (built 16).
+- Date fields: PM uses native type=date (shows "dd-----yyyy" on staging, native popup); FM uses a custom .dp-popup picker. Two date pickers in one product.

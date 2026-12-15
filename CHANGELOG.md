@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15: Components batch 7, lane B (Salma)
+- Phase: Components, status review. Search Input, Date Input (➜ Inputs), Date Picker + Day (➜ Date Picker), Filter Drawer + Row, Nested Filter Drawer (➜ Filter Drawer). Icons Chevron Left, Search.
+- Tokens: 12 Semantic, 5 primitives, font-size/picker, 3 text styles, shadow/popover.
+- Storybook synced: no
+
 ## 2026-12-15: Components batch 6, lane B (Salma)
 - Phase: Components, status review. Checkbox, Radio, Switch, Text Input, Select Input (pages ➜ Checkbox, ➜ Radio, ➜ Switch, ➜ Inputs).
 - Tokens: 5 Semantic, 3 primitives, line-height/label 18; text style label 12/16 -> 12/18 (measured on staging).

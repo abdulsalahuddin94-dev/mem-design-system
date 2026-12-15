@@ -56,3 +56,4 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - Toast padding 17 x 15 and radius 2 are off the 4-grid (built 16 x 16, radius 2 kept).
 - Modal (SweetAlert2): Confirm is green and Cancel red on a delete question, so red means "keep". Popup bg equals the page bg (#1F1F25) in Dark, with only the 40 % backdrop to separate it. Default SweetAlert warning colors (#F8BB86) are outside the palette.
 - Breadcrumb exists only in FM (Tailwind classes, #A0A0A0 / #DEC9FF), not in the Bootstrap PM pages.
+- Tabs: in FM code (_Tabs.cshtml) but on no staging page yet; Figma follows the NERA "Tab · Count" design. Count pill padding 1 x 5 is off the 4-grid.

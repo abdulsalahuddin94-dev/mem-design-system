@@ -27,14 +27,14 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | # | Component (Figma name) | Tier | Depends on | Figma page | Code source | Status | Owner |
 |---|---|---|---|---|---|---|---|
 | 11 | Navigation / Link | Atom | Icon | ➜ Buttons | PM: table link `.fw-semibold` #848CC4, Reset `.btn-link` | review | Salma (for Abdul) |
-| 12 | Navigation / Tab (not on PM pages: skipped 2026-12-15) | Atom | Count Badge | ➜ Tabs | `Components/_Tabs.cshtml`, `js/tabs.js` | todo | |
+| 12 | Navigation / Tab | Atom | - (own count pill) | ➜ Tabs | FM `Components/_Tabs.cshtml`, `js/tabs.js`; visuals from NERA "Tab · Count" (not on staging yet) | review | Salma (for Abdul) |
 | 13 | Navigation / Pagination Item | Atom | - | ➜ Pagination | PM: `.page-item .page-link` (6 x 12, border, joined) | review | Salma (for Abdul) |
 | 14 | Navigation / Breadcrumb Item | Atom | - | ➜ Breadcrumb | FM Create page: `a.!text-description` / `span.text-primary.font-medium` (14 / 20) | review | Salma (for Abdul) |
 | 15 | Navigation / Stepper Step | Atom | Icon | ➜ Stepper | `Components/_Stepper.cshtml`, `css/stepper.css` | todo | |
 | 16 | Data Display / Status Chip | Atom | Icon | ➜ Badges & Chips | PM: `.badge.bg-light-subtle.fs-11.rounded-pill` (23 high) | review | Salma (for Abdul) |
 | 17b | Navigation / Side Bar Item (new, PM) | Atom | Icon | ➜ Side Bar | PM: `.startbar .nav-link` (42, radius 10, 13 / 20 500) | review | Salma (for Abdul) |
 | 17 | Data Display / Skeleton | Atom | - | ➜ Loading | PM: `.placeholder.rounded` in `.custom-table.style-skeleton` | review | Salma (for Abdul) |
-| 18 | Navigation / Tabs (not on PM pages: skipped) | Molecule | Tab | ➜ Tabs | `Components/_Tabs.cshtml` | todo | |
+| 18 | Navigation / Tabs | Molecule | Tab | ➜ Tabs | FM `Components/_Tabs.cshtml` (row + 1 px bottom line) | review | Salma (for Abdul) |
 | 19 | Navigation / Pagination | Molecule | Pagination Item | ➜ Pagination | PM: `.real-table-pagination` (info + ul.pagination) | review | Salma (for Abdul) |
 | 20 | Navigation / Breadcrumb | Molecule | Breadcrumb Item, Icon | ➜ Breadcrumb | FM: `nav.flex.items-center` gap 4 + `fa-chevron-right text-xs` | review | Salma (for Abdul) |
 | 21 | Navigation / Stepper | Molecule | Stepper Step | ➜ Stepper | `Components/_Stepper.cshtml`, `js/stepper.js` | todo | |

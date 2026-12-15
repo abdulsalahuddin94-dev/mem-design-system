@@ -10,7 +10,8 @@ Shared log for Abdul and Salma. One entry per working session.
   - #26 Modal (new page ➜ Modals): SweetAlert2 delete confirmation + example on the overlay (shown locally, nothing saved).
 - New icons: Icon / Chevron Right, Icon / Close (Font Awesome 6 Solid, same build as Chevron Down).
 - Tokens: 14 Semantic (toast, overlay, modal, alert, breadcrumb), 12 primitives, radius/xs 2, radius/sm 4, radius/popup 5, effect shadow/toast, text style modal/text.
-- Next: Tabs (#12, #18), Data Table, Page Header, Top Bar.
+- #12 Tab + #18 Tabs (new page ➜ Tabs): read from the Forms Management Figma "Tab · Count" (Forms Overview, node 396:8020) with its NERA Dark / Light values, because no staging page has tabs. Default / Selected, Label, Count, Show Count. Tokens: 7 Semantic, 5 primitives, line-height/count 14, text style `count`.
+- Next: Data Table, Page Header, Top Bar.
 
 ## 2026-12-15 (21), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
 - Tabs and Breadcrumb are not on the PM pages (FM only): skipped. Built instead, measured on staging, audit 0 raw, status `review`:

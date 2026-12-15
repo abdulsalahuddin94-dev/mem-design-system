@@ -4,20 +4,35 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 
 Last update: 2026-12-15, Salma (Claude Code).
 
-> **SOURCE CHANGED (Abdul, 2026-12-15 12:54):** the design system source is every PM page in the left sidebar (SyntroTheme CSS + `_PmStyles.cshtml` + staging). Forms Management pages are excluded and become findings. Components (lanes A and B) are **on hold** until the PM Foundation is approved again.
+> ## 👋 Abdul, read this first: what Salma finished on 2026-12-15 (sessions 18-19)
+> You OK'd Salma to do the Foundation write and to build lane A. Everything below is in Figma and pushed.
 >
-> **Where we are (2026-12-15 13:13):**
-> - Staging was read (read only, dev user MEM_Admin, no password) on all PM pages, Dark and Light: `audits/staging-capture/`.
-> - Table 1 Primitives (PM) approved and in Figma (30). Table 1b (14 Light primitives), the 2 renames and Table 2 Semantic approved 13:13: see `docs/variable-map-pm.md`.
-> - **Done (Salma, 2026-12-15):** Table 1b (14) + 2 renames + Table 2 Semantic (28) written to Figma, read back exact. Old FM Semantic (67) and `legacy-fm/*` still there.
-> - **Done (Salma, 2026-12-15):** rebind map approved and applied on every page (incl. ➜ Buttons, ➜ Loading with OK), ➜ Colors rebuilt, 147 old variables deleted. Audit: 0 raw colors on doc pages (Icons 4 raw = known findings #15, Cover 7 raw). Kept: 13 `legacy-fm/*` (status icons, effect styles).
-> - **Done:** Table 3 (no change) and Table 4 Radius written.
-> - **Done (Salma, 2026-12-15):** Tables 5 Size, 6 Typography, 7 Effects written; ➜ Colors, ➜ Typography, ➜ Shadows, ➜ Corner Radius pages updated. PM Foundation tokens complete and checked against staging computed styles (see Staging check in `docs/variable-map-pm.md`).
-> - **Components (Salma for Abdul, OK 2026-12-15):** lane A #1 Button, #2 Icon Button, #3 Count Badge, #4 Spinner, #5 Divider built on PM tokens, in `review`.
-> - **Next step:** Abdul reviews #1-5; continue lane A (Tooltip, Link, Status Chip, side bar item); replace the icons with Remix Icon (Abdul 12:57), rebuild Button and Spinner on the new tokens, rewrite the component tracker from the PM pages, rewrite ➜ Code Findings (FM pages must be fixed + Bootstrap leftovers + Calendar).
+> **1. PM Foundation is complete** (all on the PM source, checked against staging computed styles, Dark and Light):
+> - Primitives: Table 1 + Table 1b + renames; all `legacy-fm/*` deleted except 10 on the status icons (go with the Remix swap).
+> - Semantic: Table 2 (28) + 11 added while building components (button, badge, nav icon, focus ring, menu-active bg). Old FM Semantic deleted after a rebind of 1,390 paints (map in `docs/variable-map-pm.md`).
+> - Tables 3-7 written: Spacing unchanged, Radius 8 / 8 / 10 / 12 / 16 / full, Size 38 / 46 / 42 / 48 / 23, Typography (PM role styles: `topbar-title`, `page-title`, `subtitle`, `nav/medium`, `body/*`, `label`, `small/semibold`, `pill`, `badge`), Effects (Bootstrap shadows, card, dropdown, side bar glow).
+> - Doc pages updated: ➜ Colors (rebuilt), ➜ Typography, ➜ Shadows, ➜ Corner Radius & spacings.
+>
+> **2. Two rule changes you should know** (Salma decided, please confirm):
+> - **Decimals rounded to the 8-point grid** (line heights and radius to x4, font sizes to whole numbers): radius 6.4 -> 8, body 12.992 / 19.488 -> 13 / 20, badge 9.744 -> 10 / 12, small 11.368 / 17.052 -> 11 / 16. Rule updated in `CLAUDE.md`; exact values kept as findings.
+> - **Focus ring = primary at 50 %** (`border/focus-ring`), not the Bootstrap green the code uses (finding).
+>
+> **3. Lane A components #1-5, built by Salma for you, status `review`** (`docs/COMPONENTS.md`):
+> - #1 Navigation / Button (➜ Buttons): rebuilt. Primary / Light x Default 38 / Large 44 x 5 states = 20 variants (Outline, Neutral, Small dropped: not used on PM pages). Map: `docs/maps/button.md`.
+> - #2 Navigation / Icon Button (➜ Buttons): Top Bar 48 / Control 46 x Default / Focus.
+> - #3 Data Display / Count Badge (new page ➜ Badges & Chips).
+> - #4 Data Display / Spinner (➜ Loading): kept, rebound, description updated.
+> - #5 Data Display / Divider (new page ➜ Divider).
+>
+> **4. Your next steps**
+> 1. Review and approve the 4 decisions in "Waiting for Abdul" below (or tell Salma what to change).
+> 2. Review components #1-5 in Figma -> set them `done` in `docs/COMPONENTS.md`.
+> 3. Then, in order: Remix icons (replaces ➜ Icons, removes the last `legacy-fm`), rewrite `docs/COMPONENTS.md` from the PM pages (still the FM list), continue lane A from #6 Tooltip (Link, Status Chip, side bar item ...), rewrite ➜ Code Findings, add the new component tokens to ➜ Colors.
+>
+> Not measured yet: form label line height (Add PM Jobs page), kept 12 / 16.
 
 ## Current phase
-Foundation. **Foundation approved (Abdul, 2026-12-15).** Icons done (➜ Icons). Next: components, in two lanes (`docs/COMPONENTS.md`, 47 components; recipe `docs/COMPONENT_RECIPE.md`). Lane A Abdul, lane B Salma. First: Button (map sent to Abdul). Open: 3 icon colors not in the palette (findings #15).
+Components (lane A #1-5 in review). PM Foundation complete, waiting for Abdul's re-approval (below). Lane B (Salma, ⭐Form Elements) starts after the component list is rewritten from the PM pages.
 
 ## Standing rules
 - **Dark is the default mode (Abdul, 2026-12-15).** In the Semantic collection Dark is the first (default) mode and Light the second. Every component is designed, built and previewed in Dark; Light is only a mode switch inside the design. Doc pages show Dark first (left), Light next to it when useful.
@@ -43,6 +58,10 @@ Foundation. **Foundation approved (Abdul, 2026-12-15).** Icons done (➜ Icons).
 ## Waiting for Abdul (decisions)
 | # | Decision | Options | Status |
 |---|---|---|---|
+| W1 | Re-approve the PM Foundation (lifts the component hold) | approve / change | open (Salma 2026-12-15) |
+| W2 | Decimals rounded to the 8-point grid | keep / back to exact code values | open, applied |
+| W3 | Focus ring primary @50 % instead of Bootstrap green | keep / use the green | open, applied |
+| W4 | Button: only Primary + Light, Default 38 + Large 44 (Outline, Neutral, Small removed) | keep / add back | open, applied |
 
 ## Next steps (in order; one table approved at a time before it is written)
 | # | Step | Who |

@@ -8,7 +8,8 @@ Shared log for Abdul and Salma. One entry per working session.
 - Data Display / Count Badge (review): new page ➜ Badges & Chips; pill 16 high (staging 16.5), 10 / 700 black on #CFB1FF; Count text property; new `surface/badge-bg`, `text/on-badge`.
 - Data Display / Spinner (review): kept (16, 270 deg ring 2), arc bound to `text/body-color`, description from `.spinner-border-sm`. Button icon gap set to 6 (`me-1` on staging).
 - Data Display / Divider (review): new page ➜ Divider; Horizontal / Vertical, 1 px `border/border-color`.
-- Next (lane A, for Abdul): Tooltip, Link, Status Chip, side bar item, Tabs ... Abdul reviews #1-5.
+- **For Abdul:** full summary of sessions 18-19 at the top of `docs/STATUS.md` (Foundation complete, 2 rule changes, components #1-5 in review, 4 decisions W1-W4 waiting for you).
+- Next (lane A): Abdul reviews #1-5 and W1-W4; then Remix icons, COMPONENTS.md rewrite from PM, #6 Tooltip, Link, Status Chip, side bar item.
 
 ## 2026-12-15 (18), Salma (Claude Code, Figma Desktop Bridge)
 - Done: Table 1b (14 Light primitives) and renames (indigo/200 -> purple/200, gray/950 -> gray/550) in Figma, read back 14/14; Table 2 Semantic in Figma: 25 new + 3 re-pointed (primary/default, surface/input-bg, surface/table-header-bg), read back 28/28. Note: re-pointing primary/default and surface/input-bg changes ➜ Buttons colors (lane A).

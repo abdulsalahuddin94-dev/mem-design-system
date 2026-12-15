@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (11), Abdul (Claude Code)
+- Done: ⭐Setup pages (Typography, Colors, Shadows, Radius/Spacing/Size, Code Findings); full audit 0 raw values.
+- Next: Foundation checkpoint (Abdul approves), then components. Open: Dark as default mode (asked Abdul).
+
 ## 2026-12-15 (10), Abdul (Claude Code)
 - Done: Table 7 approved; 12 text styles + 4 effect styles in Figma, all bound to variables.
 - Next: ⭐Setup pages (➜ Colors, ➜ Typography, ➜ Code Findings), then the audit.

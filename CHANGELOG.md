@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-15 Foundation docs pages and audit
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: pages ➜ Typography, ➜ Colors, ➜ Shadows, ➜ Corner Radius & spacings, ➜ Code Findings under ⭐Setup; all values bound.
+- Audit: 0 raw values, 769/769 texts on styles, 232 bound swatches (audits/2026-12-15-foundation-audit.md).
+- Tokens: 30.3M (whole session: intake, extraction, Foundation). Time: 43m active.
+- Storybook synced: no.
+
 ## 2026-12-15 Text and effect styles in Figma
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

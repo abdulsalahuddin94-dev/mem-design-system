@@ -5,7 +5,7 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. All 7 tables are in Figma (variables, text styles, effect styles). Next: the ⭐Setup pages.
+Foundation. Foundation built and audited (0 raw values). **Waiting for Abdul at the Foundation checkpoint.** Open question: should Dark be the default mode?
 
 ## Done
 - [x] Tokens extracted from FormMgmt `staging` @ `ca135b7`: `tokens/source-inventory.md` (each value with file and line), `tokens/tokens.json`.
@@ -21,6 +21,7 @@ Foundation. All 7 tables are in Figma (variables, text styles, effect styles). N
 - [x] D7 Table 5 approved. Figma collection `Size`: `size/control/xs 32, sm 36, base 40`, `size/icon/sm 16, base 20, lg 24`, scope Width/Height.
 - [x] D8 Table 6 approved. Figma collection `Typography`: `font-family/sans` Be Vietnam Pro, `font-weight/light, normal, medium, semibold`, `font-size/*` + `line-height/*` for xs, sm, base, lg, xl, 2xl. No bold (not loaded). Added `font-size/body` 13 + `line-height/body` 19.5 (Bootstrap body default, Abdul: stay with the code; easy to remove later).
 - [x] D9 Table 7 approved. 12 text styles (`text-2xl/semibold` ... `text-xs/normal`, `body/normal`), each with family, weight, size and line height bound to Typography variables; 4 effect styles (`shadow/default, md, lg, topbar-dropdown`) with colors bound to alpha Primitives.
+- [x] ⭐Setup pages: ➜ Typography, ➜ Colors (Semantic Light / Dark + Primitives, 232 bound swatches), ➜ Shadows, ➜ Corner Radius & spacings, ➜ Code Findings (14 items). Audit: `audits/2026-12-15-foundation-audit.md`.
 
 ## Waiting for Abdul (decisions)
 | # | Decision | Options | Status |
@@ -36,9 +37,9 @@ Foundation. All 7 tables are in Figma (variables, text styles, effect styles). N
 | 5 | ~~Table 5 Size~~ done | - |
 | 6 | ~~Table 6 Typography~~ done | - |
 | 7 | ~~Table 7 styles~~ done | - |
-| 8 | ⭐Setup pages: ➜ Colors (swatches bound, Light / Dark frames), ➜ Typography (samples on text styles) | anyone |
-| 8b | Page `➜ Code Findings` in ⭐Setup: one frame listing every item of `docs/code-findings.md` (Abdul asked, for the developers); after Table 7 so its text uses text styles | anyone |
-| 9 | Audit (0 raw values, 0 unbound) + Light / Dark screenshots | anyone |
+| 8 | ~~⭐Setup pages~~ done |: ➜ Colors (swatches bound, Light / Dark frames), ➜ Typography (samples on text styles) | anyone |
+| 8b | ~~Code Findings page~~ done | in ⭐Setup: one frame listing every item of `docs/code-findings.md` (Abdul asked, for the developers); after Table 7 so its text uses text styles | anyone |
+| 9 | ~~Audit~~ done; Foundation checkpoint with Abdul | (0 raw values, 0 unbound) + Light / Dark screenshots | anyone |
 | 10 | **Foundation checkpoint**: Abdul approves | Abdul |
 | 11 | Icons, then components from the FM partials (Atoms, Molecules, Organisms, Patterns), one approval per component | after 10 |
 | 12 | Storybook, only after Abdul agrees the DS | later |

@@ -12,7 +12,7 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 ## Phase 0: shared atoms first (others depend on them)
 | # | Component (Figma name) | Tier | Lane | Depends on | Figma page | Code source | Status | Owner |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Navigation / Button | Atom | A | Icon | ⭐Navigation ➜ Buttons | PM: Bootstrap `.btn-primary`, `.btn-light` (map: `docs/maps/button.md`) | in progress | Salma (for Abdul, OK 2026-12-15) |
+| 1 | Navigation / Button | Atom | A | Icon | ⭐Navigation ➜ Buttons | PM: Bootstrap `.btn-primary`, `.btn-light` (map: `docs/maps/button.md`) | review | Salma (for Abdul, OK 2026-12-15) |
 | 2 | Navigation / Icon Button | Atom | A | Icon | ⭐Navigation ➜ Buttons | `Shared/Components/_FilterButton.cshtml` (`h-8 min-w-8`) | todo | |
 | 3 | Data Display / Count Badge | Atom | A | - | ⭐Data Display ➜ Badges & Chips | filter count `w-5 h-5 rounded-full bg-primary` | todo | |
 | 4 | Data Display / Spinner | Atom | A | - | ⭐Data Display ➜ Loading | `crms-spinner`, `js-btn-spinner` | todo | |

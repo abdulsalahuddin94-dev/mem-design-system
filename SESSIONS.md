@@ -2,6 +2,9 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (19), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
+- Navigation / Button rebuilt on PM tokens (review): Primary / Light x Default 38 / Large 44 x 5 states = 20 variants; 7 new Semantic + 7 primitives (button hover, Light button, focus ring); audit 0 raw. Focus ring = 4px outside stroke `border/focus-ring` (code: Bootstrap green, finding).
+
 ## 2026-12-15 (18), Salma (Claude Code, Figma Desktop Bridge)
 - Done: Table 1b (14 Light primitives) and renames (indigo/200 -> purple/200, gray/950 -> gray/550) in Figma, read back 14/14; Table 2 Semantic in Figma: 25 new + 3 re-pointed (primary/default, surface/input-bg, surface/table-header-bg), read back 28/28. Note: re-pointing primary/default and surface/input-bg changes ➜ Buttons colors (lane A).
 - Then: rebind map approved; 1,390 paints rebound on 8 pages (incl. ➜ Buttons and ➜ Loading, OK given), ➜ Colors rebuilt on the PM tokens, 147 old variables deleted (13 legacy-fm kept: status icons + effect styles).

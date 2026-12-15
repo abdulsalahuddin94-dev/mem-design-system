@@ -39,3 +39,8 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 | 26 | Color | `.form-control` Dark is `#373747` in `PurpleTheme.css`, but staging renders inputs `#25262A` and search groups `#29292F` | `PurpleTheme.css`, `darkTheme.css` |
 | 27 | Color | `body` background set three times (`#1E1E2F`, `#12131A`, `rgb(31,31,37)`); only the last wins | `PurpleTheme.css`, `darkTheme.css` |
 | 28 | Color | Leftover Bootstrap greys and blue in PM views (`#212529`, `#6C757D`, `#DEE2E6`, `#0D6EFD`) | PM views |
+
+## PM Button (2026-12-15, Salma, from staging)
+- `.btn-primary` focus ring is Bootstrap green `rgba(67,206,118,.5)` and the active border `#1DA750`: leftovers from the default theme. DS uses `border/focus-ring` (primary at 50%).
+- White text on `#7E89C1` is 3.4:1, below 4.5:1 for 13px text.
+- Button sizes are decimals (37.7 / 45.1 high, padding 8.272 x 15.2, radius 6.4); DS rounds them to 38 / 44, 8 x 16, radius 8.

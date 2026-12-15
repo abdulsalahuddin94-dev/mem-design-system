@@ -2,13 +2,14 @@
   "project": "MEM Design System",
   "collaboration": "team",
   "team": {
-    "repo": null,
+    "repo": "https://github.com/abdulsalahuddin94-dev/mem-design-system",
     "members": [
       "Abdul",
       "Salma"
     ],
     "flow": "push to main",
-    "locks": []
+    "locks": [],
+    "visibility": "private (pending Abdul)"
   },
   "has_storybook": false,
   "storybook_plan": "later",

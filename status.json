@@ -142,6 +142,7 @@
       "Dropdown Menu Light bg not measured",
       "Tabs: on no staging page, built from the FM Figma Tab · Count",
       "Builder tokens (*/builder-*, option-selected, modal-fm) Light values mapped from FM Light palette, not measured"
-    ]
+    ],
+    "in_progress": "NERA Forms Components rebuild in MEM styling: 15 of 22 done, left Field Config / Follow-up, Add Field Bar, Duration Settings, Form Settings Summary, Jobs Table Row, PM Form Row, MEM Footer (see CHANGELOG 2026-12-15 IN PROGRESS)"
   }
 }

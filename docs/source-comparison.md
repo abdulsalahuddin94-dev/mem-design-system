@@ -53,3 +53,52 @@ Bootstrap leftovers to note: `--bs-primary-rgb` and `--bs-focus-ring-color` are 
 
 ## Size of the rework
 - Medium: about 1 session for the Foundation values (variables keep their names, so the Button and docs pages update by themselves), plus a decision on icons. The token extraction is slower than FM because the PM values are spread across hard-coded CSS, so staging screenshots are needed to confirm what actually wins on screen.
+
+---
+
+# PM extraction (draft, not written to Figma)
+
+Source = the PM pages in the left sidebar (Dashboard, Calendar, Classifications, Types, Doc Types, Active / Completed / All Jobs, Add PM Jobs). Stylesheets they load (`Shared/SyntroTheme/_ThemeStyles.cshtml`, in order): `bootstrap.min.css`, `icons.min.css`, `app.min.css`, `lexend-mega.css`, `remixicon.css`, fullcalendar, select2, sweetalert2, `select2comp.css`, `purpletheme.css`, `darktheme.css`, plus `PreventiveMaintenance/_PmStyles.cshtml`. Later files win. Values marked (staging) must be confirmed on staging before they are written.
+
+## Draft per table (old FM value -> PM value)
+### Table 1: Primitives
+- Replace the FM Tailwind palette with the PM palette: primary `#7E89C1`, primary hover `#8088C0` @75%, date-picker accent `#868EC7`, secondary `#95A0C5`, success `#22C5AD`, info `#41CBD8`, warning `#FF9F43`, danger `#EF4D56`, light `#F4F6F9`, dark `#2B2D3B`; dark greys `#121319`, `#12131A`, `#1F1F25`, `#1E1E2F`, `#121115`, `#202221`, `#25282D`, `#29292F`, `#303036`, `#333547`, `#373747`, `#3A3B40`; text `#D9E1EC`, `#AAB0B9`, `#96A0B5`; light greys `#F0F0F0`, `#F5F5F5`, `#E2E7F1`. The PM side has no ramps: each value becomes one primitive (names by hue and step, e.g. `indigo/400 = #7E89C1`), to agree with Abdul.
+
+### Table 2: Semantic (Dark default / Light)
+| Role | FM Dark -> PM Dark | FM Light -> PM Light |
+|---|---|---|
+| primary | `#DEC9FF` -> `#7E89C1` | `#515B92` -> `#7E89C1` |
+| on-primary (button text) | `#121319` -> `#FFFFFF` (3.4:1, finding) | `#FFFFFF` -> `#FFFFFF` |
+| page-bg | `#1D1D1F` -> `#1F1F25` (staging) | `#F6F6F6` -> `#F0F0F0` |
+| main-section-bg / card | `#121319` -> `#121319` | `#FFFFFF` -> `#F5F5F5` (`--bs-secondary-bg`) |
+| top bar / side bar | n/a -> `#12131A` | n/a (staging) |
+| table row / row hover | -> `#121115` / `#303036` | (staging) |
+| input-bg | `#1D1D1F` -> `#373747` | `#FFFFFF` -> `#F5F5F5` (card bg) |
+| border | `#46464F` -> `#333547` | `#D4D4D4` -> `#E2E7F1` |
+| text main / body | near white -> `#D9E1EC`, emphasis `#FFFFFF` | -> `#2B2D3B`, emphasis `#000000` |
+| text secondary | -> `#AAB0B9` | -> `#96A0B5` |
+| success / info / warning / danger | FM status -> `#22C5AD` / `#41CBD8` / `#FF9F43` / `#EF4D56` (both modes) | same |
+
+### Table 3: Spacing
+Bootstrap spacers (0.25 / 0.5 / 1 / 1.5 / 3 rem = 4 / 8 / 16 / 24 / 48) plus the Tailwind-like steps we have. Keep our `space/*` scale; add none unless a PM value is missing. Control padding `0.517rem x 0.95rem` (8.3 x 15.2) is off-scale (finding).
+
+### Table 4: Radius
+`0.25 / 0.4 / 0.5 / 1 / 2 rem` = 4 / 6.4 / 8 / 16 / 32, pill 50rem. Default (buttons, inputs, cards) 6.4 instead of FM 8 (`rounded-lg`). `_PmStyles` also uses 4, 6, 8, 10, 12 px.
+
+### Table 5: Size
+Button and input height 38 (13px x 1.5 + 2 x 0.517rem + 2px border) instead of FM 36; small button (`btn-sm`) about 31; `btn-xs` icon button (staging).
+
+### Table 6: Typography
+Font Be Vietnam Pro (same). Body 13 / 1.5 (same). Button 13 / 500 (FM 14 / 500). Form label 12 / 500 (FM 14). Headings and `_PmStyles` sizes: 0.7, 0.75, 0.8, 0.875, 1.5 rem; weights 500 / 600 / 700 (700 is not loaded; finding stays). Page title size (staging).
+
+### Table 7: Effects
+`--bs-box-shadow-sm` 0 2 4 rgba(0,0,0,.075), default 0 8 16 rgba(0,0,0,.15), lg 0 16 48 rgba(0,0,0,.175); card 0 3 16 rgba(142,134,171,.05); `_PmStyles` 0 4 12 rgba(0,0,0,.15).
+
+### Icons
+PM pages use Remix Icon (`ri-*`, most), Line Awesome (`las la-*`), Font Awesome (`fa-*`) and a few Iconoir. The 91 FM SVG icons are not used on PM pages. Decision needed: one icon set for the DS (Remix is the most used).
+
+### Components seen on PM pages (re-check of the 47-item inventory)
+Button (`btn-primary`, `btn-outline-primary rounded-pill`, `btn-light border text-* rounded-3` action buttons, `btn-link`, `btn-xs` icon button, `btn-close`), Form control / Select2, Badge (`rounded-pill`, subtle with border), Custom table (row bg, hover, header `#673AB7` @4%), Table skeleton, List pager, No data found, Sort select, Dynamic filter, Change record order (drag rows), Card, Modal, Date range picker, Full calendar, Dashboard stat cards and charts, Side bar, Top bar, Footer. The FM-only items (stepper, form builder, nested filter drawer, tab group input) leave the DS list; PM-only items (calendar, dashboard charts, record order, sort select) join it. A new tracker is written after the Foundation is approved.
+
+### Bootstrap leftovers (findings)
+Green focus ring `rgba(34,197,94,.25)`, `--bs-primary-rgb 34,197,94`, `link-hover-color #1B9E4B`, `.btn-primary` active border `#1DA750`, `primary-text-emphasis #0E4F26`, `.btn-primary` shadow `rgba(34,197,94,.35)`.

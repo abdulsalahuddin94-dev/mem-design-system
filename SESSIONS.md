@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (5), Abdul (Claude Code)
+- Done: Table 3 approved; Figma collection `Spacing` (15 variables).
+- Next: Table 4 Radius for approval.
+
 ## 2026-12-15 (4), Abdul (Claude Code)
 - Done: Abdul approved Table 2 and decided to match the code for now. Figma: collection `Semantic` (Light / Dark), 70 aliases. Added `docs/code-findings.md` (14 items for the developers).
 - Next: Table 3 Spacing for approval. Later: `➜ Code Findings` frame in Figma (after text styles).

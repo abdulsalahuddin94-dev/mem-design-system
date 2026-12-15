@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Spacing in Figma
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: collection `Spacing` (mode `Value`), 15 FLOAT variables `space/0` to `space/16`, scope Gap.
+- Storybook synced: no.
+
 ## 2026-12-15 Semantic in Figma
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

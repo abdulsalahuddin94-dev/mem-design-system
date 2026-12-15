@@ -117,6 +117,27 @@ Before the old Semantic and `legacy-fm/*` variables are deleted, every binding o
 
 Not covered here: the 4 effect styles are bound to `legacy-fm/alpha/black-10`, `gray-4f-30`, `gray-d1-15`; they move with Table 7 Effects, so those 3 legacy alphas stay until then. Icons bound to `legacy-fm/*` (status icons) stay until the Remix swap. ➜ Buttons and ➜ Loading are lane A (Abdul): rebind only with his OK.
 
+## Table 3: Spacing (proposed 2026-12-15, Salma, waiting for approval)
+Keep the 15 `space/*` as they are (0, 2, 4, 6, 8, 10, 12, 14, 16, 20, 24, 28, 32, 40, 64). The PM paddings measured on staging fit them (table header 16 x 12, card and page gaps 16 / 24). Off-scale, listed as a finding, not snapped: control padding 8.27 x 15.2 (`.btn`, `.form-control`, Bootstrap 0.47rem x 0.95rem).
+
+## Table 4: Radius (proposed 2026-12-15, Salma, waiting for approval)
+Values change in place, so every bound node follows.
+| Variable | Now | Proposed | Used on staging |
+|---|---|---|---|
+| radius/none | 0 | 0 | |
+| radius/default | 4 | **6.4** (`var(--bs-border-radius)`, 0.4rem) | buttons, inputs, Select2, filter button |
+| radius/md | 6 | **8** | search group, sort select, btn-light |
+| radius/lg | 8 | **10** | side bar items |
+| radius/xl | 12 | 12 | table outer corners |
+| radius/2xl | 16 | 16 (`rounded-4`, 1rem) | form cards |
+| radius/full | 9999 | 9999 | status pill, badges |
+| radius/role/inner | -> default | -> default 6.4 | controls |
+| radius/role/element | -> lg | -> md 8 | control groups |
+| radius/role/container | -> xl | -> xl 12 | tables, cards |
+| radius/role/page | -> 2xl | -> 2xl 16 | form cards |
+| radius/role/full | -> full | -> full | pills |
+Finding: top bar icon button uses 20% (9.6 on 48), not a fixed value.
+
 ## Next tables (to propose, one at a time)
 - Table 3 Spacing: keep `space/*`; control padding 8.27 x 15.2 is off-scale (finding).
 - Table 4 Radius: default 6.4 (`0.4rem`) for buttons and inputs, 8 for search / filter / sort groups, 10 for side bar items, 12 for table corners and rounded-4 cards (staging check), pill.

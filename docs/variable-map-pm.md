@@ -117,11 +117,11 @@ Before the old Semantic and `legacy-fm/*` variables are deleted, every binding o
 
 Not covered here: the 4 effect styles are bound to `legacy-fm/alpha/black-10`, `gray-4f-30`, `gray-d1-15`; they move with Table 7 Effects, so those 3 legacy alphas stay until then. Icons bound to `legacy-fm/*` (status icons) stay until the Remix swap. ➜ Buttons and ➜ Loading are lane A (Abdul): rebind only with his OK.
 
-## Table 3: Spacing (proposed 2026-12-15, Salma, waiting for approval)
+## Table 3: Spacing (approved 2026-12-15, no Figma change)
 Keep the 15 `space/*` as they are (0, 2, 4, 6, 8, 10, 12, 14, 16, 20, 24, 28, 32, 40, 64). The PM paddings measured on staging fit them (table header 16 x 12, card and page gaps 16 / 24). Off-scale, listed as a finding, not snapped: control padding 8.27 x 15.2 (`.btn`, `.form-control`, Bootstrap 0.47rem x 0.95rem).
 
-## Table 4: Radius (proposed 2026-12-15, Salma, waiting for approval)
-Values change in place, so every bound node follows.
+## Table 4: Radius (approved and written 2026-12-15, Salma)
+Values changed in place, so every bound node follows. Code syntax now Bootstrap (`var(--bs-border-radius)`, `-xl`, `-pill`). ➜ Corner Radius labels updated.
 | Variable | Now | Proposed | Used on staging |
 |---|---|---|---|
 | radius/none | 0 | 0 | |
@@ -138,7 +138,46 @@ Values change in place, so every bound node follows.
 | radius/role/full | -> full | -> full | pills |
 Finding: top bar icon button uses 20% (9.6 on 48), not a fixed value.
 
-## Next tables (to propose, one at a time)
+## Table 5: Size (proposed 2026-12-15, Salma, waiting for approval)
+| Variable | Now | Proposed | Used on staging |
+|---|---|---|---|
+| size/control/base | 40 | **38** | buttons, inputs, Select2 (13 x 1.5 + 2 x 0.517rem + 2 border) |
+| size/control/lg | - | **46** (new) | search group, filter button, sort select |
+| size/control/sm | 36 | delete (FM `h-9`); bound nodes -> base | |
+| size/control/xs | 32 | delete (FM `h-8`); bound nodes -> base | |
+| size/nav/item | - | **42** (new) | side bar item |
+| size/nav/icon-button | - | **48** (new) | top bar icon buttons |
+| size/pill | - | **23** (new) | status pill |
+| size/icon/sm, base, lg | 16, 20, 24 | keep | Remix icons |
+`btn-sm` (~31) not measured yet: add when a component needs it.
+
+## Table 6: Typography (proposed 2026-12-15, Salma, waiting for approval)
+Font Be Vietnam Pro and body 13 / 19.5 stay. Added, from staging (computed) and `_PmStyles`:
+| Variable | Value | Used for |
+|---|---|---|
+| font-weight/bold | 700 (new) | page title, status pill, badges. Finding stays: the app loads 300-600, so 700 is synthesized |
+| font-size/2xs + line-height/2xs | 9.7 / 12 | filter chip, count badge |
+| font-size/pill + line-height/pill | 11 / 11 | status pill |
+| font-size/title + line-height/title | 20 / 24 | page title |
+| line-height/nav | 20 | side bar item, buttons (13 / 20) |
+| line-height/subtitle | 16.8 | subtitle 14 / 16.8 |
+
+New text styles (role names, PM): `page-title` 20/24 bold, `subtitle` 14/16.8 normal, `body/normal` 13/19.5 (exists), `body/medium` 13/20 medium (nav, buttons), `body/semibold` 13/19.5 semibold (table links), `label` 12/16 medium (form labels, sort label), `pill` 11/11 bold, `badge` 9.7/12 bold.
+The 11 Tailwind-step styles (`text-2xl/semibold` ... `text-xs/normal`) stay for the docs pages for now; delete them when the components are rebuilt and nothing uses them.
+
+## Table 7: Effects (proposed 2026-12-15, Salma, waiting for approval)
+New alpha primitives: `alpha/black-7-5` rgba(0,0,0,.075), `alpha/black-17-5` rgba(0,0,0,.175), `alpha/card-5` rgba(142,134,171,.05), `alpha/yellow-49` rgba(245,239,28,.49) (`alpha/black-15` exists).
+| Effect style | Now (FM) | Proposed (PM) |
+|---|---|---|
+| shadow/sm | shadow/md renamed | 0 2 4 black-7-5 (`--bs-box-shadow-sm`) |
+| shadow/default | 0 1 3 + 0 1 2 black-10 | 0 8 16 black-15 (`--bs-box-shadow`) |
+| shadow/lg | 0 10 15 + 0 4 6 black-10 | 0 16 48 black-17-5 (`--bs-box-shadow-lg`) |
+| shadow/card | - | 0 3 16 card-5 (`.card`) |
+| shadow/dropdown | shadow/topbar-dropdown renamed | 0 4 12 black-15 (`_PmStyles`) |
+| shadow/sidebar-glow | - | inner shadow, yellow-49 (side bar, offsets to measure) |
+After this the last 3 `legacy-fm/alpha/*` are deleted.
+
+## Next
 - Table 3 Spacing: keep `space/*`; control padding 8.27 x 15.2 is off-scale (finding).
 - Table 4 Radius: default 6.4 (`0.4rem`) for buttons and inputs, 8 for search / filter / sort groups, 10 for side bar items, 12 for table corners and rounded-4 cards (staging check), pill.
 - Table 5 Size: button and input 38, search / filter / sort 46, side bar item 42, top bar icon button 48, status pill 23.

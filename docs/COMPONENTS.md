@@ -17,21 +17,22 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | 3 | Data Display / Count Badge | Atom | A | - | ⭐Data Display ➜ Badges & Chips | PM: filter count `.badge.rounded-pill.text-black` bg #CFB1FF | review | Salma (for Abdul) |
 | 4 | Data Display / Spinner | Atom | A | - | ⭐Data Display ➜ Loading | PM: Bootstrap `.spinner-border-sm` (16, ring 2.5 currentColor) | review | Salma (for Abdul) |
 | 5 | Data Display / Divider | Atom | A | - | ⭐Data Display ➜ Divider | PM: 1 px `var(--bs-border-color)` (table rows, borders) | review | Salma (for Abdul) |
-| 6 | Data Display / Tooltip | Atom | A | - | ⭐Data Display ➜ Tooltips | `js/TooltipHelper.js`, `helpers/truncation-tooltip.js` | todo | |
+| 6 | Data Display / Tooltip | Atom | A | - | ⭐Data Display ➜ Tooltips | PM: Bootstrap `.tooltip-inner` (inverted, 12 / 18, 6 x 12, 90 %) | review | Salma (for Abdul) |
 | 7 | Form Elements / Checkbox | Atom | B | Icon | ⭐Form Elements ➜ Checkbox & Radio | `js/CheckboxInput.js` | todo | |
 | 8 | Form Elements / Radio | Atom | B | - | ⭐Form Elements ➜ Checkbox & Radio | `js/RadioButtonInput.js` | todo | |
 | 9 | Form Elements / Switch | Atom | B | - | ⭐Form Elements ➜ Switch | `Components/Form/_SwitchInput.cshtml` | todo | |
-| 10 | Form Elements / Chip | Atom | B | Icon | ⭐Form Elements ➜ Chips | `js/ChipsSelectCheckboxInput.js` | todo | |
+| 10 | Form Elements / Chip | Atom | B | Icon | ⭐Form Elements ➜ Chips | PM: applied filter `.badge.rounded-pill.bg-light` + × | review | Salma |
 
 ## Lane A: ⭐Navigation + ⭐Data Display
 | # | Component (Figma name) | Tier | Depends on | Figma page | Code source | Status | Owner |
 |---|---|---|---|---|---|---|---|
-| 11 | Navigation / Link | Atom | Icon | ➜ Buttons | `Components/BackToListLink.cshtml` | todo | |
+| 11 | Navigation / Link | Atom | Icon | ➜ Buttons | PM: table link `.fw-semibold` #848CC4, Reset `.btn-link` | review | Salma (for Abdul) |
 | 12 | Navigation / Tab | Atom | Count Badge | ➜ Tabs | `Components/_Tabs.cshtml`, `js/tabs.js` | todo | |
 | 13 | Navigation / Pagination Item | Atom | Icon | ➜ Pagination | `Components/_Pagination.cshtml` | todo | |
 | 14 | Navigation / Breadcrumb Item | Atom | Icon | ➜ Breadcrumb | `Components/_Breadcrumb.cshtml` | todo | |
 | 15 | Navigation / Stepper Step | Atom | Icon | ➜ Stepper | `Components/_Stepper.cshtml`, `css/stepper.css` | todo | |
-| 16 | Data Display / Status Chip | Atom | Icon | ➜ Badges & Chips | `Components/_StatusChip.cshtml` (`h-[26px] rounded-full`) | todo | |
+| 16 | Data Display / Status Chip | Atom | Icon | ➜ Badges & Chips | PM: `.badge.bg-light-subtle.fs-11.rounded-pill` (23 high) | review | Salma (for Abdul) |
+| 17b | Navigation / Side Bar Item (new, PM) | Atom | Icon | ➜ Side Bar | PM: `.startbar .nav-link` (42, radius 10, 13 / 20 500) | review | Salma (for Abdul) |
 | 17 | Data Display / Skeleton | Atom | - | ➜ Loading | `data-table.js` skeleton rows | todo | |
 | 18 | Navigation / Tabs | Molecule | Tab | ➜ Tabs | `Components/_Tabs.cshtml` | todo | |
 | 19 | Navigation / Pagination | Molecule | Pagination Item, Icon Button | ➜ Pagination | `Components/_Pagination.cshtml` | todo | |

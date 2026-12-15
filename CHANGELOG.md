@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15: Components batch 2 (Salma; lane A for Abdul + lane B Chip)
+- Phase: Components, status review. Data Display / Status Chip, Form Elements / Chip (new page ➜ Chips), Data Display / Tooltip (new page ➜ Tooltips), Navigation / Link, Navigation / Side Bar Item (new page ➜ Side Bar). Tokens: `surface/tooltip-bg`, `text/tooltip`, `text/menu-icon`, `gray/990`, `indigo/650`, `line-height/tooltip`, text style `tooltip`.
+- Storybook synced: no
+
 ## 2026-12-15: Lane A components #1-5 on PM tokens (Salma for Abdul)
 - Phase: Components. Tool: Claude Code (Figma Desktop Bridge, Claude in Chrome read only on staging), Salma for Abdul (OK 2026-12-15). Status: review.
 - Navigation / Button: rebuilt, Primary / Light x Default 38 / Large 44 x Default, Hover, Focus, Disabled, Loading = 20 variants (was 30). Focus uses the hover colors + 4 px ring `border/focus-ring`; icon gap 6. Map: `docs/maps/button.md`.

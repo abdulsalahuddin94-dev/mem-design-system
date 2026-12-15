@@ -45,3 +45,6 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - White text on `#7E89C1` is 3.4:1, below 4.5:1 for 13px text.
 - Button sizes are decimals (37.7 / 45.1 high, padding 8.272 x 15.2, radius 6.4); DS rounds them to 38 / 44, 8 x 16, radius 8.
 - Top bar icon buttons use radius 20% (9.6 on 48); DS rounds to 8 (radius/role/inner). No hover style on .nav-icon or the sort button.
+- Status pills: every status (Active, Postponed, Canceled ...) uses the same `.bg-light-subtle` style; no color per status.
+- Reset link and the applied-filter × are Bootstrap green `#7ADC9E` in Dark (`--bs-link-color` leftover); Light is `#7E89C1`. DS uses primary in both.
+- Applied filter chip text stays `#D9E1EC` in Light on `#F4F6F9` (low contrast) when the theme is switched.

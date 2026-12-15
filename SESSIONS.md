@@ -2,6 +2,16 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (20), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
+- Built 5 more on PM tokens, all measured on staging, audit 0 raw, status `review`:
+  - #16 Data Display / Status Chip (➜ Badges & Chips): 23 high, 11 / 700, #555B7E / #FAFBFC; all statuses share this style (finding).
+  - #10 Form Elements / Chip (new page ➜ Chips, lane B): applied filter chip, pill 24 (26.6), 10 / 700, Remove ×; example with the "Status:" label.
+  - #6 Data Display / Tooltip (new page ➜ Tooltips): Top / Bottom, inverted (white Dark / black Light) at 90 %, 12 / 18.
+  - #11 Navigation / Link (➜ Buttons): Table (semibold #848CC4) / Action (Reset, primary) x Default / Focus.
+  - Navigation / Side Bar Item (new, page ➜ Side Bar): Default / Active / Focus, 42 high, radius 10, icon #4D6089 / white.
+- New tokens: `surface/tooltip-bg`, `text/tooltip`, `text/menu-icon`, primitives `gray/990`, `indigo/650`, `line-height/tooltip` 18, text style `tooltip`.
+- Next (lane A): Tabs, Pagination, Breadcrumb, Skeleton, Stat Card, Empty State, Dropdown Menu ...
+
 ## 2026-12-15 (19), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
 - Navigation / Button rebuilt on PM tokens (review): Primary / Light x Default 38 / Large 44 x 5 states = 20 variants; 7 new Semantic + 7 primitives (button hover, Light button, focus ring); audit 0 raw. Focus ring = 4px outside stroke `border/focus-ring` (code: Bootstrap green, finding); Focus uses the hover colors (`.btn:focus-visible`).
 - Navigation / Icon Button (review): Top Bar 48 / Control 46 x Default / Focus = 4 variants, Icon swap; new `text/nav-icon` (#A1A8BD / #96A0B5). Code has no hover style for these.

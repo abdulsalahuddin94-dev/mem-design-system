@@ -23,11 +23,12 @@ Last update: 2026-12-15, Salma (Claude Code).
 > - #3 Data Display / Count Badge (new page ➜ Badges & Chips).
 > - #4 Data Display / Spinner (➜ Loading): kept, rebound, description updated.
 > - #5 Data Display / Divider (new page ➜ Divider).
+> - Session 20: #6 Tooltip, #11 Link, #16 Status Chip, Side Bar Item (new, PM), and lane B #10 Chip, all `review`.
 >
 > **4. Your next steps**
 > 1. Review and approve the 4 decisions in "Waiting for Abdul" below (or tell Salma what to change).
 > 2. Review components #1-5 in Figma -> set them `done` in `docs/COMPONENTS.md`.
-> 3. Then, in order: Remix icons (replaces ➜ Icons, removes the last `legacy-fm`), rewrite `docs/COMPONENTS.md` from the PM pages (still the FM list), continue lane A from #6 Tooltip (Link, Status Chip, side bar item ...), rewrite ➜ Code Findings, add the new component tokens to ➜ Colors.
+> 3. Then, in order: Remix icons (replaces ➜ Icons, removes the last `legacy-fm`), rewrite `docs/COMPONENTS.md` from the PM pages (still the FM list), continue lane A (Tabs, Pagination, Breadcrumb, Skeleton, Stat Card, Empty State, Dropdown Menu ...), rewrite ➜ Code Findings, add the new component tokens to ➜ Colors.
 >
 > Not measured yet: form label line height (Add PM Jobs page), kept 12 / 16.
 

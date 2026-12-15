@@ -15,7 +15,7 @@
   "storybook_plan": "later",
   "storybook_ask_at": "foundation-and-components-approved",
   "last_change": "2026-12-15",
-  "unsynced_entries": 13,
+  "unsynced_entries": 15,
   "unsynced_since": "2026-12-15",
   "last_storybook_sync": null,
   "mobile_setup": null,
@@ -86,7 +86,34 @@
       "Navigation / Icon Button",
       "Data Display / Count Badge",
       "Data Display / Spinner",
-      "Data Display / Divider"
+      "Data Display / Divider",
+      "Data Display / Tooltip",
+      "Form Elements / Chip",
+      "Navigation / Link",
+      "Navigation / Tab",
+      "Navigation / Pagination Item",
+      "Navigation / Breadcrumb Item",
+      "Data Display / Status Chip",
+      "Navigation / Side Bar Item",
+      "Data Display / Skeleton",
+      "Navigation / Tabs",
+      "Navigation / Pagination",
+      "Navigation / Breadcrumb",
+      "Data Display / Stat Card",
+      "Data Display / Empty State",
+      "Data Display / Dropdown Menu",
+      "Data Display / Toast",
+      "Data Display / Modal"
+    ],
+    "next": [
+      "Data Display / Data Table",
+      "Navigation / Page Header",
+      "Navigation / Top Bar (new, PM)"
+    ],
+    "open": [
+      "Empty State: PM empty-ic.png not in Figma yet (placeholder)",
+      "Dropdown Menu Light bg not measured",
+      "Tabs: on no staging page, built from the FM Figma Tab · Count"
     ]
   }
 }

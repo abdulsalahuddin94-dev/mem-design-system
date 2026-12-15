@@ -3,6 +3,7 @@
 ## 2026-12-15: Components batch 7, lane B (Salma)
 - Phase: Components, status review. Search Input, Date Input (➜ Inputs), Date Picker + Day (➜ Date Picker), Filter Drawer + Row, Nested Filter Drawer (➜ Filter Drawer). Icons Chevron Left, Search.
 - Tokens: 12 Semantic, 5 primitives, font-size/picker, 3 text styles, shadow/popover.
+- Figma canvas: every variant set has the standard dashed purple stroke (#9747FF, dash 10 / 5, radius 5).
 - Storybook synced: no
 
 ## 2026-12-15: Components batch 6, lane B (Salma)

@@ -10,6 +10,7 @@ Shared log for Abdul and Salma. One entry per working session.
   - #41 Filter Drawer + Filter Drawer Row and #42 Nested Filter Drawer (Content Options / Date Range) (new page ➜ Filter Drawer).
 - Icons: Chevron Left, Search. Tokens: 12 Semantic (drawer, back link, filter item, picker), 5 primitives, font-size/picker 15, text styles drawer-title, picker/title, label/semibold, effect shadow/popover.
 - Fix: Text / Select / Date Input variants now hug (64) after the label grew to 18.
+- Salma: all 24 variant sets now use Figma's standard variant stroke (#9747FF, 1 px dashed 10 / 5, radius 5); new sets follow it. Canvas only, not a token.
 - Note: an empty page named "-" (2nd in the page list) appeared in the file this session; not removed.
 
 ## 2026-12-15 (24), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)

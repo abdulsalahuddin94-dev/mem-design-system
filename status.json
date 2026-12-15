@@ -9,7 +9,7 @@
     ],
     "flow": "push to main",
     "locks": [],
-    "visibility": "private (pending Abdul)"
+    "visibility": "public"
   },
   "has_storybook": false,
   "storybook_plan": "later",

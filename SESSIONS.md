@@ -2,6 +2,12 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (26), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
+- 7 builder components from the FM New form page, audit 0 raw, `review`: Field Type Item, Radio Select, Range Input, Upload Field, Field Card (new row 45b), Form Fields Builder (➜ Form Builder), Form Settings Modal. Fields added on the unsaved New form page only to look; nothing saved.
+- Tokens: 15 Semantic `*/builder-*`, option-selected, modal-fm, on-builder-primary; primitives gray/720 #1D1D1F, gray/610 #292931, red/350 #FF6767; text style text-xs/normal-upper. Light values of the builder tokens are mapped from the FM Light palette, not measured (open).
+- Side Bar (full organism) added as row 17c, todo (user request).
+- Incident: a same-origin fetch over the sidebar links hit /Auth/Logout and signed the browser out of staging. Nothing changed on staging. Multi Select, Tab Group, Search Autosuggest, Inline Filter, Stepper and Side Bar wait for a sign-in.
+
 ## 2026-12-15 (25), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
 - 5 more Form Elements from the PM filter flow, audit 0 raw, status `review` (drawers opened on staging only to look; nothing applied or saved):
   - #37 Search Input (➜ Inputs): Size Default 38 (drawers) / Large 46 (toolbar) x Placeholder / Filled.

@@ -33,6 +33,7 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | 15 | Navigation / Stepper Step | Atom | Icon | ➜ Stepper | `Components/_Stepper.cshtml`, `css/stepper.css` | todo | |
 | 16 | Data Display / Status Chip | Atom | Icon | ➜ Badges & Chips | PM: `.badge.bg-light-subtle.fs-11.rounded-pill` (23 high) | review | Salma (for Abdul) |
 | 17b | Navigation / Side Bar Item (new, PM) | Atom | Icon | ➜ Side Bar | PM: `.startbar .nav-link` (42, radius 10, 13 / 20 500) | review | Salma (for Abdul) |
+| 17c | Navigation / Side Bar | Organism | Side Bar Item | ➜ Side Bar | PM layout `.startbar` (logo, module switcher, menu) | todo | Salma |
 | 17 | Data Display / Skeleton | Atom | - | ➜ Loading | PM: `.placeholder.rounded` in `.custom-table.style-skeleton` | review | Salma (for Abdul) |
 | 18 | Navigation / Tabs | Molecule | Tab | ➜ Tabs | FM `Components/_Tabs.cshtml` (row + 1 px bottom line) | review | Salma (for Abdul) |
 | 19 | Navigation / Pagination | Molecule | Pagination Item | ➜ Pagination | PM: `.real-table-pagination` (info + ul.pagination) | review | Salma (for Abdul) |
@@ -53,20 +54,21 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | 29 | Form Elements / Text Input | Atom | - | ➜ Inputs | Bootstrap `.form-label` + `.form-control` (PM CSS) | review | Salma |
 | 30 | Form Elements / Select Input | Atom | Icon | ➜ Inputs | Bootstrap `.form-select` (PM CSS) | review | Salma |
 | 31 | Form Elements / Multi Select | Molecule | Checkbox, Chip, Select Input | ➜ Selects | `js/SelectCheckboxInput.js`, `js/ChipsSelectCheckboxInput.js` | todo | |
-| 32 | Form Elements / Radio Select | Molecule | Radio, Select Input | ➜ Selects | `js/RadioSelectInput.js`, `js/RadioSelectCheckboxInput.js` | todo | |
+| 32 | Form Elements / Radio Select | Molecule | Radio | ➜ Selects | FM `.js-setting-option` radio cards (Form settings) | review | Salma |
 | 33 | Form Elements / Date Input | Atom | Icon | ➜ Inputs | PM `input.form-control[type=date]` (Schedule Date drawer) | review | Salma |
 | 34 | Form Elements / Date Picker (+ Date Picker Day) | Molecule | Icon | ➜ Date Picker | FM `.dp-popup` (PM uses the native picker) | review | Salma |
-| 35 | Form Elements / Range Input | Molecule | Text Input | ➜ Inputs | `js/RangeInput.js`, `js/RangeSelectInput.js` | todo | |
+| 35 | Form Elements / Range Input | Molecule | Select Input | ➜ Inputs | FM linear-scale From / To; `js/RangeInput.js` | review | Salma |
 | 36 | Form Elements / Tab Group Input | Molecule | - | ➜ Inputs | `Components/Form/_TabGroupInput.cshtml` | todo | |
 | 37 | Form Elements / Search Input | Atom | Icon | ➜ Inputs | PM `.input-group.bg-light.rounded-3` (toolbar 46, drawers 38) | review | Salma |
 | 38 | Form Elements / Search Autosuggest | Molecule | Search Input, Dropdown Menu (A) | ➜ Search | `Components/_SearchAutosuggestInput.cshtml`, `_SearchFilterHint.cshtml` | todo | |
-| 39 | Form Elements / Upload Field | Molecule | Icon, Button (A) | ➜ Upload | upload in `FmFormTemplates` | todo | |
-| 40 | Form Elements / Field Type Item | Molecule | Icon | ➜ Form Builder | `js-field-type` in `_FormFieldsBuilder.cshtml` | todo | |
+| 39 | Form Elements / Upload Field | Molecule | Icon | ➜ Upload | FM file-upload preview (dashed box + hint) | review | Salma |
+| 40 | Form Elements / Field Type Item | Molecule | Icon | ➜ Form Builder | `js-field-type` in `_FormFieldsBuilder.cshtml` | review | Salma |
 | 41 | Form Elements / Filter Drawer (+ Filter Drawer Row) | Organism | Button, Icon | ➜ Filter Drawer | PM `#pmSharedFilter_offcanvas` | review | Salma |
 | 42 | Form Elements / Nested Filter Drawer | Organism | Search Input, Checkbox, Date Input, Button | ➜ Filter Drawer | PM `#pmSharedFilter_field_*` offcanvas | review | Salma |
 | 43 | Form Elements / Inline Filter | Organism | Search Input, Icon Button (A), Chip | ➜ Filters | `Components/_InlineFilter.cshtml`, `js/inline-filter.js` | todo | |
-| 44 | Form Elements / Form Settings Modal | Organism | Modal (A), inputs above | ➜ Form Builder | `FmFormTemplates/_FormSettingsModal.cshtml`, `js/form-settings.js` | todo | |
-| 45 | Form Elements / Form Fields Builder | Organism | Field Type Item, inputs, Icon Button (A) | ➜ Form Builder | `FmFormTemplates/_FormFieldsBuilder.cshtml`, `js/form-fields-builder.js`, `js/JoinedFieldRow.js` | todo | |
+| 44 | Form Elements / Form Settings Modal | Organism | Radio Select | ➜ Form Builder | FM `#form-settings-modal` | review | Salma |
+| 45 | Form Elements / Form Fields Builder | Organism | Field Type Item, Field Card, Checkbox | ➜ Form Builder | FM `_FormFieldsBuilder.cshtml` | review | Salma |
+| 45b | Form Elements / Field Card | Molecule | Checkbox, Icon | ➜ Form Builder | FM field card (`.js-field-title`, `.js-collapse-chevron`) | review | Salma |
 
 ## Patterns (together, after both lanes)
 | # | Component | Tier | Depends on | Figma page | Code source | Status | Owner |

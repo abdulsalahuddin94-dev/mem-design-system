@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15: Components batch 8, form builder (Salma)
+- Phase: Components, status review. Field Type Item, Field Card, Form Fields Builder, Form Settings Modal (➜ Form Builder), Radio Select (➜ Selects), Range Input (➜ Inputs), Upload Field (➜ Upload).
+- Tokens: builder set (15 Semantic, 3 primitives), text style text-xs/normal-upper. Builder Light values not measured yet.
+- Storybook synced: no
+
 ## 2026-12-15: Components batch 7, lane B (Salma)
 - Phase: Components, status review. Search Input, Date Input (➜ Inputs), Date Picker + Day (➜ Date Picker), Filter Drawer + Row, Nested Filter Drawer (➜ Filter Drawer). Icons Chevron Left, Search.
 - Tokens: 12 Semantic, 5 primitives, font-size/picker, 3 text styles, shadow/popover.

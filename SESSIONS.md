@@ -2,6 +2,17 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (21), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
+- Tabs and Breadcrumb are not on the PM pages (FM only): skipped. Built instead, measured on staging, audit 0 raw, status `review`:
+  - #13 Pagination Item + #19 Pagination (new page ➜ Pagination): joined group, First / Middle / Last x Default / Hover / Active / Disabled; info text left.
+  - #17 Skeleton (➜ Loading): placeholder bar 12 high, text color at 50 %, + example row.
+  - #22 Stat Card (new page ➜ Cards): Primary / Success / Danger / Warning / Neutral dashboard tiles, 160 wide.
+  - #23 Empty State (new page ➜ Empty States): "No Data available" + illustration (placeholder: the PM `empty-ic.png` is not in Figma yet).
+  - #24 Dropdown Menu + Dropdown Item (new page ➜ Menus): #202221, items 12 x 24, hover #25282D.
+- New tokens: `status/neutral`, `surface/status-{success,danger,warning,neutral}-subtle`, `border/card`, `surface/dropdown-bg`, `surface/item-hover`; 9 primitives; text styles `stat-value`, `title/sm`, `small/normal`, `small/semibold-upper`.
+- Open: dropdown Light bg not measured (Bootstrap white used); the PM empty-state PNG to add.
+- Next (lane A): Toast, Modal, Data Table, Page Header, Top Bar.
+
 ## 2026-12-15 (20), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
 - Built 5 more on PM tokens, all measured on staging, audit 0 raw, status `review`:
   - #16 Data Display / Status Chip (➜ Badges & Chips): 23 high, 11 / 700, #555B7E / #FAFBFC; all statuses share this style (finding).

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15: Components batch 3 (Salma for Abdul)
+- Phase: Components, status review. Pagination Item + Pagination (➜ Pagination), Skeleton (➜ Loading), Stat Card (➜ Cards), Empty State (➜ Empty States), Dropdown Menu + Item (➜ Menus). Tabs / Breadcrumb skipped (not on PM pages). Tokens: 9 Semantic, 9 primitives, 4 text styles.
+- Storybook synced: no
+
 ## 2026-12-15: Components batch 2 (Salma; lane A for Abdul + lane B Chip)
 - Phase: Components, status review. Data Display / Status Chip, Form Elements / Chip (new page ➜ Chips), Data Display / Tooltip (new page ➜ Tooltips), Navigation / Link, Navigation / Side Bar Item (new page ➜ Side Bar). Tokens: `surface/tooltip-bg`, `text/tooltip`, `text/menu-icon`, `gray/990`, `indigo/650`, `line-height/tooltip`, text style `tooltip`.
 - Storybook synced: no

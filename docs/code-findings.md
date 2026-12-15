@@ -48,3 +48,7 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - Status pills: every status (Active, Postponed, Canceled ...) uses the same `.bg-light-subtle` style; no color per status.
 - Reset link and the applied-filter × are Bootstrap green `#7ADC9E` in Dark (`--bs-link-color` leftover); Light is `#7E89C1`. DS uses primary in both.
 - Applied filter chip text stays `#D9E1EC` in Light on `#F4F6F9` (low contrast) when the theme is switched.
+- Pagination: Disabled links (First / Previous on page 1) look the same as enabled ones.
+- Dashboard Active tile: success-green circle with a primary icon and number (other tiles match circle and icon).
+- Stat label Light color is #000000 while the table subtitle uses #94A3B8: two muted text colors.
+- Decimal sizes rounded: stat number line height 19.2 -> 20, empty title 15.59 -> 16, skeleton 1em -> 12, page link 33.1 -> 32.

@@ -35,7 +35,7 @@ Team: Abdul (owner) and Salma.
 - Pages: Cover, ⭐Setup (foundations and docs: ➜ Colors, ➜ Typography ...), ⭐Form Elements, ⭐Navigation, ⭐Data Display.
 
 ## Team flow
-- Lanes (Abdul, 2026-12-15): A = Abdul (⭐Navigation + ⭐Data Display, plus the shared atoms first), B = Salma (⭐Form Elements). Patterns together at the end.
+- Lanes (Abdul, 2026-12-15): A = Abdul (⭐Navigation + ⭐Data Display, plus the shared atoms first), B = Salma (⭐Form Elements). Patterns together at the end. All buttons (Button, Icon Button, Link, any button-like component) are Abdul's only.
 - Push to `main` directly; no pull request waiting. Pull before you start (`git pull --rebase`), push when a step is done.
 - Every working session adds an entry at the top of `SESSIONS.md`: date, who (and which tool), what was done, what is next, open questions.
 - Before editing a Figma component someone else is working on, say so in `SESSIONS.md` (or `status.json > team.locks`).

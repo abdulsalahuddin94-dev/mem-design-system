@@ -4,6 +4,7 @@ The full list of components to build from FormMgmt, in build order. **Claim a ro
 
 Status: `todo` / `in progress` / `review` (built, waiting for Abdul) / `done` (Abdul approved).
 Lanes: **A = Abdul** (⭐Navigation + ⭐Data Display), **B = Salma** (⭐Form Elements). Patterns at the end, together.
+**All buttons belong to Abdul (Abdul, 2026-12-15):** Button, Icon Button and Link (#1, #2, #11) and any new button-like component. Lane B uses their instances and never builds or edits a button.
 Code paths are under `MEM.Extra.UI/`: views `Views/FM/...`, scripts and CSS `wwwroot/StaticFiles/MEM/Shared/Modules/FM/...`.
 
 Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 shared atoms first). Lane B: 21. Patterns: 2, together.

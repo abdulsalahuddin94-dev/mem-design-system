@@ -19,7 +19,7 @@ Team: Abdul (owner) and Salma.
 - The only source is the FormMgmt code (local repo `My Projects/MEM Portal/FormMgmt`, branch `staging`). It is read only: never edit it.
 - Token files there: `MEM.Extra.UI/wwwroot/StaticFiles/MEM/Shared/Modules/FM/lib/tailwind-css/css/colors.css` and `.../js/tailwind.config.js`; font from `SyntroTheme/css/bootstrap.min.css`.
 - Staging (visual reference only, never a source): https://nera-mem-mvc-staging.runasp.net/MEMPortal/Pm?statusId=1
-- Values are copied exactly. A value that does not fit a scale is listed in `docs/variable-map.md`, never snapped.
+- Values are copied exactly, except decimals: rounded to the 8-point grid (Salma 2026-12-15; line heights and radius to multiples of 4, font sizes to whole numbers). Other off-scale values are listed as findings, never snapped.
 
 ## Files
 - `tokens/source-inventory.md`: every value with its file and line in FormMgmt, usage counts, findings.

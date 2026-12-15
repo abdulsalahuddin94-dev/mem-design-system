@@ -189,6 +189,17 @@ Corrections made after measuring PM Schedules on staging:
 - Findings: Light page heading stays #D9E1EC (Dark color) on staging; Light subtitle is #000000; Reset link green #7ADC9E (Bootstrap leftover).
 - Not measured: form label line height (Add PM Jobs page not reached); label stays 12 / 16 500.
 
+## Decision: round decimals to the 8-point grid (Salma, 2026-12-15)
+Replaces "values copied exactly, never snapped" for decimal values only. Line heights and radius -> nearest multiple of 4; font sizes -> nearest whole number; a line height is never below its font size. Whole numbers (10, 23, 38, 42, 46) are unchanged.
+| Variable | Code / staging | Figma now |
+|---|---|---|
+| radius/default | 6.4 (0.4rem) | 8 (same as radius/md) |
+| font-size/body / line-height/body | 12.992 / 19.488 | 13 / 20 |
+| font-size/2xs / line-height/2xs | 9.744 / 9.744 | 10 / 12 |
+| font-size/small / line-height/small | 11.368 / 17.052 | 11 / 16 |
+| line-height/subtitle | 16.8 | 16 |
+The code values stay as findings for the developers (use the rounded values in code).
+
 ## Next
 - Table 3 Spacing: keep `space/*`; control padding 8.27 x 15.2 is off-scale (finding).
 - Table 4 Radius: default 6.4 (`0.4rem`) for buttons and inputs, 8 for search / filter / sort groups, 10 for side bar items, 12 for table corners and rounded-4 cards (staging check), pill.

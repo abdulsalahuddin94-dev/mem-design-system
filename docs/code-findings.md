@@ -44,3 +44,4 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - `.btn-primary` focus ring is Bootstrap green `rgba(67,206,118,.5)` and the active border `#1DA750`: leftovers from the default theme. DS uses `border/focus-ring` (primary at 50%).
 - White text on `#7E89C1` is 3.4:1, below 4.5:1 for 13px text.
 - Button sizes are decimals (37.7 / 45.1 high, padding 8.272 x 15.2, radius 6.4); DS rounds them to 38 / 44, 8 x 16, radius 8.
+- Top bar icon buttons use radius 20% (9.6 on 48); DS rounds to 8 (radius/role/inner). No hover style on .nav-icon or the sort button.

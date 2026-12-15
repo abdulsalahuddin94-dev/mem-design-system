@@ -38,7 +38,7 @@ Values come from the PM pages' CSS (Bootstrap `:root` / `[data-bs-theme=dark]` i
 
 Findings (not primitives): near-duplicates of the primary (`#7E89BF`, `#7D88C1`, `#848CC4`, `#868EC7`), the Bootstrap green leftovers (`--bs-link-color` dark `#7ADC9E` makes the Reset link green, focus ring `rgba(34,197,94,.25)`), `.form-control` dark `#373747` while staging shows `#29292F`, the Bootstrap greys `#212529`, `#6C757D`, `#DEE2E6`, `#0D6EFD` from leftover default classes.
 
-**Status:** Table 1 approved by Abdul 2026-12-15 13:00 and written to Figma (30 colors, read back 30/30). Renames gray/950 -> gray/550 and indigo/200 -> purple/200 approved 13:13. The 92 old FM primitives are renamed `legacy-fm/*` until Semantic is re-pointed, then deleted.
+**Status:** Table 1 approved by Abdul 2026-12-15 13:00 and written to Figma (30 colors, read back 30/30). Renames gray/950 -> gray/550 and indigo/200 -> purple/200 approved 13:13, done in Figma 2026-12-15 (Salma). Table 1b written 2026-12-15 (Salma): 14 variables, read back 14/14. The 92 old FM primitives are renamed `legacy-fm/*` until Semantic is re-pointed, then deleted.
 
 ### Table 1b: Light primitives added after the staging capture (approved 13:13)
 | Name | Hex | Used for (measured on staging) |
@@ -59,6 +59,8 @@ Findings (not primitives): near-duplicates of the primary (`#7E89BF`, `#7D88C1`,
 | gray/640 | #25262A | inputs and Select2, Dark |
 
 ## Table 2: Semantic (approved 13:13), Dark (default) | Light
+
+**Written to Figma 2026-12-15 (Salma):** 25 new + 3 re-pointed in place (`primary/default`, `surface/input-bg`, `surface/table-header-bg`), read back 28/28. Rebind done (1,390 paints on 8 pages), ➜ Colors rebuilt (28 Semantic Dark + Light, 43 Primitives), then 147 old variables deleted (42 FM Semantic, 104 legacy-fm, gray/750). Kept until later: 13 `legacy-fm/*` (10 on status icons until the Remix swap, 3 alphas on the effect styles until Table 7).
 Names follow the Bootstrap variable or the role on the PM pages. Every value measured on staging (`audits/staging-capture/`).
 | Semantic | Dark | Light |
 |---|---|---|
@@ -92,6 +94,28 @@ Names follow the Bootstrap variable or the role on the PM pages. Every value mea
 | brand/accent | yellow/400 #F5EF1C | yellow/400 |
 
 Note: `gray/750 #191A1C` (first guess for the side bar from a screenshot pixel) is not used: the computed side bar is #12131A. It is removed with the legacy cleanup.
+
+## Rebind map, old FM Semantic -> PM Semantic (approved and done 2026-12-15, Salma)
+Before the old Semantic and `legacy-fm/*` variables are deleted, every binding on them is moved. Counts = bound properties found 2026-12-15.
+| Old | New | Where |
+|---|---|---|
+| text/main-titles | text/emphasis-color | all doc pages (~1100), Icons (306, replaced by Remix later anyway), Loading |
+| text/sub-titles | text/body-color | Code Findings, Colors |
+| text/description | text/secondary-color | all doc pages (~700) |
+| text/placeholder | text/secondary-color | Colors |
+| border/default | border/border-color | Typography, Colors, Code Findings |
+| border/darker | border/border-color | Buttons (16) |
+| surface/page-bg | surface/body-bg | every doc page frame, Buttons |
+| surface/main-section-bg | surface/card-bg | Shadows, Code Findings |
+| primary/lighter | primary/subtle | Radius & spacings, Code Findings |
+| primary/light | primary/accent | Radius & spacings |
+| neutral/0 | primary/on-primary | Buttons (80) |
+| neutral/600 | text/body-color | Buttons (80) |
+| info, success, warning, danger, caution `/dark` | status/info, success, warning, danger, warning | Code Findings tags |
+| info, success, warning, danger, caution `/lighter` | surface/control-bg (no subtle status bg in PM) | Code Findings tags |
+| everything else (neutral/*, color-bg/*, other/*, static/*, the rest of the ramps) | none: only on the ➜ Colors swatches, which are rebuilt | Colors |
+
+Not covered here: the 4 effect styles are bound to `legacy-fm/alpha/black-10`, `gray-4f-30`, `gray-d1-15`; they move with Table 7 Effects, so those 3 legacy alphas stay until then. Icons bound to `legacy-fm/*` (status icons) stay until the Remix swap. ➜ Buttons and ➜ Loading are lane A (Abdul): rebind only with his OK.
 
 ## Next tables (to propose, one at a time)
 - Table 3 Spacing: keep `space/*`; control padding 8.27 x 15.2 is off-scale (finding).

@@ -19,7 +19,7 @@ Foundation. Tables 1-6 (all variable collections) are in Figma; Table 7 (text an
 - [x] D5 Table 3 approved. Figma collection `Spacing` (mode `Value`): 15 FLOAT variables `space/*`, scope Gap (gap and padding), code syntax = Tailwind step.
 - [x] D6 Table 4 approved. Figma collection `Radius`: 7 scale steps + 5 role aliases (`radius/role/inner, element, container, page, full`), scope Corner radius.
 - [x] D7 Table 5 approved. Figma collection `Size`: `size/control/xs 32, sm 36, base 40`, `size/icon/sm 16, base 20, lg 24`, scope Width/Height.
-- [x] D8 Table 6 approved. Figma collection `Typography`: `font-family/sans` Be Vietnam Pro, `font-weight/light, normal, medium, semibold`, `font-size/*` + `line-height/*` for xs, sm, base, lg, xl, 2xl. No bold (not loaded), no 13px body (findings).
+- [x] D8 Table 6 approved. Figma collection `Typography`: `font-family/sans` Be Vietnam Pro, `font-weight/light, normal, medium, semibold`, `font-size/*` + `line-height/*` for xs, sm, base, lg, xl, 2xl. No bold (not loaded). Added `font-size/body` 13 + `line-height/body` 19.5 (Bootstrap body default, Abdul: stay with the code; easy to remove later).
 
 ## Waiting for Abdul (decisions)
 | # | Decision | Options | Status |

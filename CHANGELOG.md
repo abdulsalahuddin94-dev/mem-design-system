@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Body text size
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: `font-size/body` 13 and `line-height/body` 19.5 added to Typography (Bootstrap body default).
+- Storybook synced: no.
+
 ## 2026-12-15 Typography variables in Figma
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

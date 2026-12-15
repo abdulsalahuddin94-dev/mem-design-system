@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (9), Abdul (Claude Code)
+- Done: Abdul chose to stay with the code: added `font-size/body` 13 and `line-height/body` 19.5 (Bootstrap body) to Typography. Text style `body/normal` added to Table 7.
+- Next: Table 7 approval.
+
 ## 2026-12-15 (8), Abdul (Claude Code)
 - Done: Table 6 approved; Figma collection `Typography` (17 variables).
 - Next: Table 7 text and effect styles for approval.

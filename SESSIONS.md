@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (12), Abdul (Claude Code)
+- Done: Abdul's rule: Dark is the default. Semantic modes are now Dark (default) then Light; values swapped and read back 70/70; doc frames re-pinned, Dark boards first. Rule added to CLAUDE.md and STATUS.
+- Next: Foundation checkpoint (Abdul), then icons and components, all built in Dark.
+
 ## 2026-12-15 (11), Abdul (Claude Code)
 - Done: ⭐Setup pages (Typography, Colors, Shadows, Radius/Spacing/Size, Code Findings); full audit 0 raw values.
 - Next: Foundation checkpoint (Abdul approves), then components. Open: Dark as default mode (asked Abdul).

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Dark is the default mode
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: Semantic modes reordered by value swap to Dark (default), Light; doc frames re-pinned, Dark boards placed first.
+- Storybook synced: no.
+
 ## 2026-12-15 Foundation docs pages and audit
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

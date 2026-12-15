@@ -4,6 +4,9 @@ Design system for MEM (Forms management), the parent of the Cost Module. Close t
 
 Team: Abdul (owner) and Salma.
 
+## Dark first
+**Dark is the default mode (Abdul, 2026-12-15).** In the Semantic collection Dark is the first (default) mode and Light the second. Every component is designed, built and previewed in Dark; Light is only a mode switch inside the design. Doc pages show Dark first (left), Light next to it when useful.
+
 ## Start here (every session, any person or AI tool)
 1. `git pull --rebase`.
 2. Read `docs/STATUS.md`: where we are, open decisions, the ordered next steps and who does each.

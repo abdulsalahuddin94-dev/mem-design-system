@@ -5,7 +5,10 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. Foundation built and audited (0 raw values). **Waiting for Abdul at the Foundation checkpoint.** Open question: should Dark be the default mode?
+Foundation. Foundation built and audited (0 raw values). **Waiting for Abdul at the Foundation checkpoint.**
+
+## Standing rules
+- **Dark is the default mode (Abdul, 2026-12-15).** In the Semantic collection Dark is the first (default) mode and Light the second. Every component is designed, built and previewed in Dark; Light is only a mode switch inside the design. Doc pages show Dark first (left), Light next to it when useful.
 
 ## Done
 - [x] Tokens extracted from FormMgmt `staging` @ `ca135b7`: `tokens/source-inventory.md` (each value with file and line), `tokens/tokens.json`.
@@ -22,6 +25,7 @@ Foundation. Foundation built and audited (0 raw values). **Waiting for Abdul at 
 - [x] D8 Table 6 approved. Figma collection `Typography`: `font-family/sans` Be Vietnam Pro, `font-weight/light, normal, medium, semibold`, `font-size/*` + `line-height/*` for xs, sm, base, lg, xl, 2xl. No bold (not loaded). Added `font-size/body` 13 + `line-height/body` 19.5 (Bootstrap body default, Abdul: stay with the code; easy to remove later).
 - [x] D9 Table 7 approved. 12 text styles (`text-2xl/semibold` ... `text-xs/normal`, `body/normal`), each with family, weight, size and line height bound to Typography variables; 4 effect styles (`shadow/default, md, lg, topbar-dropdown`) with colors bound to alpha Primitives.
 - [x] ⭐Setup pages: ➜ Typography, ➜ Colors (Semantic Light / Dark + Primitives, 232 bound swatches), ➜ Shadows, ➜ Corner Radius & spacings, ➜ Code Findings (14 items). Audit: `audits/2026-12-15-foundation-audit.md`.
+- [x] Dark made the default mode: Semantic modes are now Dark, Light (values swapped and read back 70/70, doc frames re-pinned, Dark boards first).
 
 ## Waiting for Abdul (decisions)
 | # | Decision | Options | Status |

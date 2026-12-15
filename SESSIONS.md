@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (8), Abdul (Claude Code)
+- Done: Table 6 approved; Figma collection `Typography` (17 variables).
+- Next: Table 7 text and effect styles for approval.
+
 ## 2026-12-15 (7), Abdul (Claude Code)
 - Done: Table 5 approved; Figma collection `Size` (6 variables).
 - Next: Table 6 Typography for approval.

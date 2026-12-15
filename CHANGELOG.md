@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Typography variables in Figma
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: collection `Typography` (mode `Value`): font family, 4 weights, 6 sizes with line heights.
+- Storybook synced: no.
+
 ## 2026-12-15 Size in Figma
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

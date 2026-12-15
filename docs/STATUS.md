@@ -5,7 +5,7 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. Tables 1-3 (Primitives, Semantic, Spacing) are in Figma; Table 4 (Radius) waits for Abdul's approval.
+Foundation. Tables 1-4 (Primitives, Semantic, Spacing, Radius) are in Figma; Table 5 (Size) waits for Abdul's approval.
 
 ## Done
 - [x] Tokens extracted from FormMgmt `staging` @ `ca135b7`: `tokens/source-inventory.md` (each value with file and line), `tokens/tokens.json`.
@@ -17,11 +17,12 @@ Foundation. Tables 1-3 (Primitives, Semantic, Spacing) are in Figma; Table 4 (Ra
 - [x] D3: match the code exactly for now; every difference is listed in `docs/code-findings.md` for the developers (Abdul).
 - [x] D4 Table 2 approved. Figma collection `Semantic` (Light / Dark): 70 aliases, scopes by group, read back 70/70.
 - [x] D5 Table 3 approved. Figma collection `Spacing` (mode `Value`): 15 FLOAT variables `space/*`, scope Gap (gap and padding), code syntax = Tailwind step.
+- [x] D6 Table 4 approved. Figma collection `Radius`: 7 scale steps + 5 role aliases (`radius/role/inner, element, container, page, full`), scope Corner radius.
 
 ## Waiting for Abdul (decisions)
 | # | Decision | Options | Status |
 |---|---|---|---|
-| D6 | Table 4 Radius + role aliases | approve / change | open |
+| D7 | Table 5 Size | approve / change | open |
 
 ## Next steps (in order; one table approved at a time before it is written)
 | # | Step | Who |
@@ -29,7 +30,7 @@ Foundation. Tables 1-3 (Primitives, Semantic, Spacing) are in Figma; Table 4 (Ra
 | 1 | ~~Table 1 Primitives~~ done | - |
 | 2 | ~~Table 2 Semantic~~ done | - |
 | 3 | ~~Table 3 Spacing~~ done | - |
-| 4 | Table 4 Radius + role aliases | approval, then anyone |
+| 4 | ~~Table 4 Radius~~ done | - |
 | 5 | Table 5 Size | approval, then anyone |
 | 6 | Table 6 Typography variables (Be Vietnam Pro) | approval, then anyone |
 | 7 | Table 7 Text styles + effect styles | approval, then anyone |

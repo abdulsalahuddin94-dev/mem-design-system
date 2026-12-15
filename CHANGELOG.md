@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Radius in Figma
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: collection `Radius` (mode `Value`): none 0, default 4, md 6, lg 8, xl 12, 2xl 16, full 9999 + role aliases inner, element, container, page, full.
+- Storybook synced: no.
+
 ## 2026-12-15 Spacing in Figma
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

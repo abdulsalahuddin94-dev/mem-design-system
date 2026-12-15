@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (6), Abdul (Claude Code)
+- Done: Table 4 approved; Figma collection `Radius` (7 steps + 5 role aliases).
+- Next: Table 5 Size for approval.
+
 ## 2026-12-15 (5), Abdul (Claude Code)
 - Done: Table 3 approved; Figma collection `Spacing` (15 variables).
 - Next: Table 4 Radius for approval.

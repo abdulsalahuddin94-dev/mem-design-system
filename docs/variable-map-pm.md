@@ -138,7 +138,7 @@ Values changed in place, so every bound node follows. Code syntax now Bootstrap 
 | radius/role/full | -> full | -> full | pills |
 Finding: top bar icon button uses 20% (9.6 on 48), not a fixed value.
 
-## Table 5: Size (proposed 2026-12-15, Salma, waiting for approval)
+## Table 5: Size (approved and written 2026-12-15, Salma; 32 bindings moved from sm / xs to base)
 | Variable | Now | Proposed | Used on staging |
 |---|---|---|---|
 | size/control/base | 40 | **38** | buttons, inputs, Select2 (13 x 1.5 + 2 x 0.517rem + 2 border) |
@@ -151,7 +151,7 @@ Finding: top bar icon button uses 20% (9.6 on 48), not a fixed value.
 | size/icon/sm, base, lg | 16, 20, 24 | keep | Remix icons |
 `btn-sm` (~31) not measured yet: add when a component needs it.
 
-## Table 6: Typography (proposed 2026-12-15, Salma, waiting for approval)
+## Table 6: Typography (approved and written 2026-12-15, Salma; 9 variables, 7 text styles, all 4 properties bound)
 Font Be Vietnam Pro and body 13 / 19.5 stay. Added, from staging (computed) and `_PmStyles`:
 | Variable | Value | Used for |
 |---|---|---|
@@ -165,7 +165,7 @@ Font Be Vietnam Pro and body 13 / 19.5 stay. Added, from staging (computed) and 
 New text styles (role names, PM): `page-title` 20/24 bold, `subtitle` 14/16.8 normal, `body/normal` 13/19.5 (exists), `body/medium` 13/20 medium (nav, buttons), `body/semibold` 13/19.5 semibold (table links), `label` 12/16 medium (form labels, sort label), `pill` 11/11 bold, `badge` 9.7/12 bold.
 The 11 Tailwind-step styles (`text-2xl/semibold` ... `text-xs/normal`) stay for the docs pages for now; delete them when the components are rebuilt and nothing uses them.
 
-## Table 7: Effects (proposed 2026-12-15, Salma, waiting for approval)
+## Table 7: Effects (approved and written 2026-12-15, Salma; `shadow/sidebar-glow` NOT created yet: offsets to measure on staging)
 New alpha primitives: `alpha/black-7-5` rgba(0,0,0,.075), `alpha/black-17-5` rgba(0,0,0,.175), `alpha/card-5` rgba(142,134,171,.05), `alpha/yellow-49` rgba(245,239,28,.49) (`alpha/black-15` exists).
 | Effect style | Now (FM) | Proposed (PM) |
 |---|---|---|
@@ -175,7 +175,7 @@ New alpha primitives: `alpha/black-7-5` rgba(0,0,0,.075), `alpha/black-17-5` rgb
 | shadow/card | - | 0 3 16 card-5 (`.card`) |
 | shadow/dropdown | shadow/topbar-dropdown renamed | 0 4 12 black-15 (`_PmStyles`) |
 | shadow/sidebar-glow | - | inner shadow, yellow-49 (side bar, offsets to measure) |
-After this the last 3 `legacy-fm/alpha/*` are deleted.
+Done: the last 3 `legacy-fm/alpha/*` deleted. To measure on staging: side bar glow offsets, pill and badge line heights (11 and 12 are estimates).
 
 ## Next
 - Table 3 Spacing: keep `space/*`; control padding 8.27 x 15.2 is off-scale (finding).

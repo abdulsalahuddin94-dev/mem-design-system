@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15: PM Tables 3-7
+- Phase: Foundation (rework). Tool: Claude Code (Figma Desktop Bridge), Salma. Radius 6.4 / 8 / 10, Size +4 / -2, Typography +9 variables +7 text styles, Effects 5 PM shadows, docs pages updated.
+- Storybook synced: no
+
 ## 2026-12-15: PM Table 1b, renames, Table 2 Semantic
 - Phase: Foundation (rework). Tool: Claude Code (Figma Desktop Bridge), Salma. Figma: +14 primitives, 2 renames, Semantic +25 new / 3 re-pointed.
 - Storybook synced: no

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15: Source changed to the PM pages; PM Primitives
+- Phase: Foundation (rework). Tool: Claude Code (FigCli Yolo, Claude in Chrome read only). Figma: 30 PM primitives added, 92 FM primitives renamed `legacy-fm/*` (to delete after the Semantic re-point).
+- Storybook synced: no
+
 ## 2026-12-15 Icons
 - Phase: Components (icons)
 - Tool: Claude Code (FigCli Yolo)

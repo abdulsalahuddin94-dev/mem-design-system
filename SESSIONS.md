@@ -2,6 +2,12 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (17), Abdul (Claude Code, FigCli + Claude in Chrome)
+- Abdul: Forms Management pages do not follow the DS; the source is every PM page in the sidebar. Icons: Remix Icon.
+- Done: PM extraction from the CSS (`docs/source-comparison.md`), staging capture of all PM pages Dark and Light (`audits/staging-capture/`), Table 1 Primitives written to Figma (30, old FM ones kept as `legacy-fm/*` for now), Table 1b + renames + Table 2 Semantic approved (`docs/variable-map-pm.md`).
+- Next: write Table 1b and Table 2 to Figma and delete legacy; then Tables 3-7, docs pages, Remix icons, Button rebuild, new tracker, findings page. Details in `docs/STATUS.md` > Where we are.
+- Open: Button Hover/Focus and Small size questions are moot until the Button is rebuilt on PM tokens (PM button: 38 high, radius 6.4, 13 / 500, white on #7E89C1, hover #8088C0 @75%).
+
 ## 2026-12-15 (15), Abdul (Claude Code)
 - Done: component inventory from FormMgmt (47: 17 atoms, 20 molecules, 8 organisms, 2 patterns) in `docs/COMPONENTS.md`, split in two lanes; build recipe `docs/COMPONENT_RECIPE.md`; CLAUDE.md Start here points to both.
 - Next: Abdul approves the split; lane A starts with Button, lane B (Salma) with Checkbox, Radio, Switch, Chip, Text Input.

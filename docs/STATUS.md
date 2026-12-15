@@ -4,7 +4,12 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 
 Last update: 2026-12-15, Abdul (Claude Code).
 
-> **SOURCE CHANGED (Abdul, 2026-12-15 12:54):** the design system source is every PM page in the left sidebar (Dashboard, Calendar, Classifications, Types, Doc Types, Active / Completed / All Jobs, Add PM Jobs): SyntroTheme CSS + `_PmStyles.cshtml` + staging. Forms Management pages are excluded and become findings (they must be fixed to follow the DS). Draft values per table: `docs/source-comparison.md`. **On hold** until Abdul approves each table again: no components (lane A or B), no variable changes.
+> **SOURCE CHANGED (Abdul, 2026-12-15 12:54):** the design system source is every PM page in the left sidebar (SyntroTheme CSS + `_PmStyles.cshtml` + staging). Forms Management pages are excluded and become findings. Components (lanes A and B) are **on hold** until the PM Foundation is approved again.
+>
+> **Where we are (2026-12-15 13:13):**
+> - Staging was read (read only, dev user MEM_Admin, no password) on all PM pages, Dark and Light: `audits/staging-capture/`.
+> - Table 1 Primitives (PM) approved and in Figma (30). Table 1b (14 Light primitives), the 2 renames and Table 2 Semantic approved 13:13: see `docs/variable-map-pm.md`.
+> - **Next step (whoever continues):** write Table 1b + renames + Table 2 to Figma (re-point every Semantic to the new primitives; Semantic names change, so components and docs pages that use old Semantic names must be rebound), then delete every `legacy-fm/*` primitive and old Semantic variable, audit, then propose Tables 3-7 one at a time (draft list at the end of `docs/variable-map-pm.md`), then rebuild ➜ Colors / Typography / Shadows / Radius pages, replace the icons with Remix Icon (Abdul 12:57), rebuild Button and Spinner on the new tokens, rewrite the component tracker from the PM pages, rewrite ➜ Code Findings (FM pages must be fixed + Bootstrap leftovers + Calendar).
 
 ## Current phase
 Foundation. **Foundation approved (Abdul, 2026-12-15).** Icons done (➜ Icons). Next: components, in two lanes (`docs/COMPONENTS.md`, 47 components; recipe `docs/COMPONENT_RECIPE.md`). Lane A Abdul, lane B Salma. First: Button (map sent to Abdul). Open: 3 icon colors not in the palette (findings #15).

@@ -11,8 +11,9 @@ Team: Abdul (owner) and Salma.
 1. `git pull --rebase`.
 2. Read `docs/STATUS.md`: where we are, open decisions, the ordered next steps and who does each.
 3. Read the newest entry in `SESSIONS.md`.
-4. Tell the user in 2-3 lines what is done and what is next, then continue from the first open step. Never redo a step marked done.
-5. When you finish a step: update `docs/STATUS.md`, add a `SESSIONS.md` entry, commit and push to `main`.
+4. Components: read `docs/COMPONENTS.md` (the list, lanes, owners, status) and follow `docs/COMPONENT_RECIPE.md` for every component. Work only in your lane; claim a row (push) before you start.
+5. Tell the user in 2-3 lines what is done and what is next, then continue from the first open step. Never redo a step marked done.
+6. When you finish a step: update `docs/STATUS.md`, add a `SESSIONS.md` entry, commit and push to `main`.
 
 ## Source of truth
 - The only source is the FormMgmt code (local repo `My Projects/MEM Portal/FormMgmt`, branch `staging`). It is read only: never edit it.
@@ -34,6 +35,7 @@ Team: Abdul (owner) and Salma.
 - Pages: Cover, ⭐Setup (foundations and docs: ➜ Colors, ➜ Typography ...), ⭐Form Elements, ⭐Navigation, ⭐Data Display.
 
 ## Team flow
+- Lanes (Abdul, 2026-12-15): A = Abdul (⭐Navigation + ⭐Data Display, plus the shared atoms first), B = Salma (⭐Form Elements). Patterns together at the end.
 - Push to `main` directly; no pull request waiting. Pull before you start (`git pull --rebase`), push when a step is done.
 - Every working session adds an entry at the top of `SESSIONS.md`: date, who (and which tool), what was done, what is next, open questions.
 - Before editing a Figma component someone else is working on, say so in `SESSIONS.md` (or `status.json > team.locks`).

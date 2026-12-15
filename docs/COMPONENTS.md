@@ -1,0 +1,77 @@
+# Components tracker
+
+The full list of components to build from FormMgmt, in build order. **Claim a row before you start** (set Owner + `in progress`, commit, push), so nobody builds the same thing twice. Follow `docs/COMPONENT_RECIPE.md` for every row.
+
+Status: `todo` / `in progress` / `review` (built, waiting for Abdul) / `done` (Abdul approved).
+Lanes: **A = Abdul** (⭐Navigation + ⭐Data Display), **B = Salma** (⭐Form Elements). Patterns at the end, together.
+Code paths are under `MEM.Extra.UI/`: views `Views/FM/...`, scripts and CSS `wwwroot/StaticFiles/MEM/Shared/Modules/FM/...`.
+
+Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 shared atoms first). Lane B: 21. Patterns: 2, together.
+
+## Phase 0: shared atoms first (others depend on them)
+| # | Component (Figma name) | Tier | Lane | Depends on | Figma page | Code source | Status | Owner |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Navigation / Button | Atom | A | Icon | ⭐Navigation ➜ Buttons | `fm-page.css`, buttons in `Views/FM` (`h-9 px-6 rounded-lg`) | todo (map sent to Abdul) | Abdul |
+| 2 | Navigation / Icon Button | Atom | A | Icon | ⭐Navigation ➜ Buttons | `Shared/Components/_FilterButton.cshtml` (`h-8 min-w-8`) | todo | |
+| 3 | Data Display / Count Badge | Atom | A | - | ⭐Data Display ➜ Badges & Chips | filter count `w-5 h-5 rounded-full bg-primary` | todo | |
+| 4 | Data Display / Spinner | Atom | A | - | ⭐Data Display ➜ Loading | `crms-spinner`, `js-btn-spinner` | todo | |
+| 5 | Data Display / Divider | Atom | A | - | ⭐Data Display ➜ Divider | `border-border` lines | todo | |
+| 6 | Data Display / Tooltip | Atom | A | - | ⭐Data Display ➜ Tooltips | `js/TooltipHelper.js`, `helpers/truncation-tooltip.js` | todo | |
+| 7 | Form Elements / Checkbox | Atom | B | Icon | ⭐Form Elements ➜ Checkbox & Radio | `js/CheckboxInput.js` | todo | |
+| 8 | Form Elements / Radio | Atom | B | - | ⭐Form Elements ➜ Checkbox & Radio | `js/RadioButtonInput.js` | todo | |
+| 9 | Form Elements / Switch | Atom | B | - | ⭐Form Elements ➜ Switch | `Components/Form/_SwitchInput.cshtml` | todo | |
+| 10 | Form Elements / Chip | Atom | B | Icon | ⭐Form Elements ➜ Chips | `js/ChipsSelectCheckboxInput.js` | todo | |
+
+## Lane A: ⭐Navigation + ⭐Data Display
+| # | Component (Figma name) | Tier | Depends on | Figma page | Code source | Status | Owner |
+|---|---|---|---|---|---|---|---|
+| 11 | Navigation / Link | Atom | Icon | ➜ Buttons | `Components/BackToListLink.cshtml` | todo | |
+| 12 | Navigation / Tab | Atom | Count Badge | ➜ Tabs | `Components/_Tabs.cshtml`, `js/tabs.js` | todo | |
+| 13 | Navigation / Pagination Item | Atom | Icon | ➜ Pagination | `Components/_Pagination.cshtml` | todo | |
+| 14 | Navigation / Breadcrumb Item | Atom | Icon | ➜ Breadcrumb | `Components/_Breadcrumb.cshtml` | todo | |
+| 15 | Navigation / Stepper Step | Atom | Icon | ➜ Stepper | `Components/_Stepper.cshtml`, `css/stepper.css` | todo | |
+| 16 | Data Display / Status Chip | Atom | Icon | ➜ Badges & Chips | `Components/_StatusChip.cshtml` (`h-[26px] rounded-full`) | todo | |
+| 17 | Data Display / Skeleton | Atom | - | ➜ Loading | `data-table.js` skeleton rows | todo | |
+| 18 | Navigation / Tabs | Molecule | Tab | ➜ Tabs | `Components/_Tabs.cshtml` | todo | |
+| 19 | Navigation / Pagination | Molecule | Pagination Item, Icon Button | ➜ Pagination | `Components/_Pagination.cshtml` | todo | |
+| 20 | Navigation / Breadcrumb | Molecule | Breadcrumb Item | ➜ Breadcrumb | `Components/_Breadcrumb.cshtml` | todo | |
+| 21 | Navigation / Stepper | Molecule | Stepper Step | ➜ Stepper | `Components/_Stepper.cshtml`, `js/stepper.js` | todo | |
+| 22 | Data Display / Stat Card | Molecule | Icon | ➜ Cards | `Components/_StatCard.cshtml` | todo | |
+| 23 | Data Display / Empty State | Molecule | Illustration, Button | ➜ Empty States | `Components/_EmptyState.cshtml` | todo | |
+| 24 | Data Display / Dropdown Menu | Molecule | Icon, Divider | ➜ Menus | `js/dropdown-portal.js`, row actions | todo | |
+| 25 | Data Display / Toast | Molecule | Status Icon, Icon Button | ➜ Toasts | toast in `GeneralStyle.css` / `fm-page.css` | todo | |
+| 26 | Data Display / Modal | Organism | Status Icon, Button, Icon Button | ➜ Modals | `_ConfirmModal`, `_ActionConfirmModal`, `_DeleteConfirmModal`, `_ErrorModal`, `js/ModalHelper.js` (one component, Type variant) | todo | |
+| 27 | Data Display / Data Table | Organism | Checkbox (B), Status Chip, Dropdown Menu, Skeleton, Pagination | ➜ Tables | `css/data-table.css`, `js/data-table.js`, `js/TableSortHelper.js` | todo | |
+| 28 | Navigation / Page Header | Organism | Breadcrumb, Button, Link | ➜ Page Header | `css/fm-page.css`, `Layout/_Layout.cshtml` | todo | |
+
+## Lane B: ⭐Form Elements
+| # | Component (Figma name) | Tier | Depends on | Figma page | Code source | Status | Owner |
+|---|---|---|---|---|---|---|---|
+| 29 | Form Elements / Text Input | Molecule | Icon | ➜ Inputs | `Components/Form/_TextInput.cshtml` | todo | |
+| 30 | Form Elements / Select Input | Molecule | Icon, Dropdown Menu (A) | ➜ Selects | `Components/Form/_SelectInput.cshtml`, `js/SelectInput.js`, `js/select-input-global.js` | todo | |
+| 31 | Form Elements / Multi Select | Molecule | Checkbox, Chip, Select Input | ➜ Selects | `js/SelectCheckboxInput.js`, `js/ChipsSelectCheckboxInput.js` | todo | |
+| 32 | Form Elements / Radio Select | Molecule | Radio, Select Input | ➜ Selects | `js/RadioSelectInput.js`, `js/RadioSelectCheckboxInput.js` | todo | |
+| 33 | Form Elements / Date Input | Molecule | Icon, Text Input | ➜ Date Picker | `Components/Form/_DateInput.cshtml` | todo | |
+| 34 | Form Elements / Date Picker | Molecule | Icon Button (A), Button (A) | ➜ Date Picker | `css/date-picker.css`, `js/date-picker.js` | todo | |
+| 35 | Form Elements / Range Input | Molecule | Text Input | ➜ Inputs | `js/RangeInput.js`, `js/RangeSelectInput.js` | todo | |
+| 36 | Form Elements / Tab Group Input | Molecule | - | ➜ Inputs | `Components/Form/_TabGroupInput.cshtml` | todo | |
+| 37 | Form Elements / Search Input | Molecule | Icon | ➜ Search | `Components/_SearchInput.cshtml`, `js/search-input.js` | todo | |
+| 38 | Form Elements / Search Autosuggest | Molecule | Search Input, Dropdown Menu (A) | ➜ Search | `Components/_SearchAutosuggestInput.cshtml`, `_SearchFilterHint.cshtml` | todo | |
+| 39 | Form Elements / Upload Field | Molecule | Icon, Button (A) | ➜ Upload | upload in `FmFormTemplates` | todo | |
+| 40 | Form Elements / Field Type Item | Molecule | Icon | ➜ Form Builder | `js-field-type` in `_FormFieldsBuilder.cshtml` | todo | |
+| 41 | Form Elements / Filter Drawer | Organism | inputs above, Button (A), Count Badge (A) | ➜ Filters | `Components/_FilterDrawer.cshtml`, `css/filter-drawer.css`, `js/filter-drawer.js` | todo | |
+| 42 | Form Elements / Nested Filter Drawer | Organism | Filter Drawer | ➜ Filters | `Components/_NestedFilterDrawer.cshtml`, `js/nested-drawer-filter.js` | todo | |
+| 43 | Form Elements / Inline Filter | Organism | Search Input, Icon Button (A), Chip | ➜ Filters | `Components/_InlineFilter.cshtml`, `js/inline-filter.js` | todo | |
+| 44 | Form Elements / Form Settings Modal | Organism | Modal (A), inputs above | ➜ Form Builder | `FmFormTemplates/_FormSettingsModal.cshtml`, `js/form-settings.js` | todo | |
+| 45 | Form Elements / Form Fields Builder | Organism | Field Type Item, inputs, Icon Button (A) | ➜ Form Builder | `FmFormTemplates/_FormFieldsBuilder.cshtml`, `js/form-fields-builder.js`, `js/JoinedFieldRow.js` | todo | |
+
+## Patterns (together, after both lanes)
+| # | Component | Tier | Depends on | Figma page | Code source | Status | Owner |
+|---|---|---|---|---|---|---|---|
+| 46 | Patterns / Form Templates List | Pattern | Page Header, Inline Filter, Data Table, Empty State | ⭐Patterns | `FmFormTemplates/Index.cshtml`, `_FilterView.cshtml` | todo | |
+| 47 | Patterns / Create Form Template | Pattern | Page Header, Stepper, inputs, Form Fields Builder | ⭐Patterns | `FmFormTemplates/Create.cshtml`, `_FormTemplateForm.cshtml` | todo | |
+
+## Cross-lane waits
+- Lane B needs from A: Button, Icon Button, Count Badge (phase 0, built first), Dropdown Menu (#24, before Select Input), Modal (#26, before Form Settings Modal).
+- Lane A needs from B: Checkbox (#7, before Data Table).
+- Until a dependency is `done`, build something else in your lane; never build a private copy.

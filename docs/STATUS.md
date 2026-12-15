@@ -5,7 +5,7 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. **Foundation approved (Abdul, 2026-12-15).** Icons done (➜ Icons). Next: components, starting with Button (waiting for Abdul to approve its structure map). Open: 3 icon colors not in the palette (findings #15).
+Foundation. **Foundation approved (Abdul, 2026-12-15).** Icons done (➜ Icons). Next: components, in two lanes (`docs/COMPONENTS.md`, 47 components; recipe `docs/COMPONENT_RECIPE.md`). Lane A Abdul, lane B Salma. First: Button (map sent to Abdul). Open: 3 icon colors not in the palette (findings #15).
 
 ## Standing rules
 - **Dark is the default mode (Abdul, 2026-12-15).** In the Semantic collection Dark is the first (default) mode and Light the second. Every component is designed, built and previewed in Dark; Light is only a mode switch inside the design. Doc pages show Dark first (left), Light next to it when useful.
@@ -46,7 +46,7 @@ Foundation. **Foundation approved (Abdul, 2026-12-15).** Icons done (➜ Icons).
 | 8b | ~~Code Findings page~~ done | in ⭐Setup: one frame listing every item of `docs/code-findings.md` (Abdul asked, for the developers); after Table 7 so its text uses text styles | anyone |
 | 9 | ~~Audit~~ done; Foundation checkpoint with Abdul | (0 raw values, 0 unbound) + Light / Dark screenshots | anyone |
 | 10 | ~~Foundation checkpoint~~ approved | - |
-| 11 | Icons, then components from the FM partials (Atoms, Molecules, Organisms, Patterns), one approval per component | after 10 |
+| 11 | ~~Icons~~ done; components per `docs/COMPONENTS.md` (lanes A / B) (Atoms, Molecules, Organisms, Patterns), one approval per component | after 10 |
 | 12 | Storybook, only after Abdul agrees the DS | later |
 
 ## How to work on it

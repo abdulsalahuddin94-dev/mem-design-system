@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (13), Abdul (Claude Code)
+- Done: Foundation checkpoint approved. Found the code's icon set: 91 custom SVG partials in `Views/FM/Shared/Icons/` (77 currentColor icons, 14 fixed-color illustrations) + 4 Font Awesome glyphs (xmark, chevron-down/up, plus).
+- Next: Abdul picks the icon set (recommended: the code's own icons, exact), then the ➜ Icons page.
+
 ## 2026-12-15 (12), Abdul (Claude Code)
 - Done: Abdul's rule: Dark is the default. Semantic modes are now Dark (default) then Light; values swapped and read back 70/70; doc frames re-pinned, Dark boards first. Rule added to CLAUDE.md and STATUS.
 - Next: Foundation checkpoint (Abdul), then icons and components, all built in Dark.

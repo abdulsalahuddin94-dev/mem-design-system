@@ -5,7 +5,7 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. Foundation built and audited (0 raw values). **Waiting for Abdul at the Foundation checkpoint.**
+Foundation. **Foundation approved (Abdul, 2026-12-15).** Next: icons. Waiting for Abdul: use the code's own 91 icons (+4 Font Awesome) or Lucide.
 
 ## Standing rules
 - **Dark is the default mode (Abdul, 2026-12-15).** In the Semantic collection Dark is the first (default) mode and Light the second. Every component is designed, built and previewed in Dark; Light is only a mode switch inside the design. Doc pages show Dark first (left), Light next to it when useful.
@@ -44,7 +44,7 @@ Foundation. Foundation built and audited (0 raw values). **Waiting for Abdul at 
 | 8 | ~~⭐Setup pages~~ done |: ➜ Colors (swatches bound, Light / Dark frames), ➜ Typography (samples on text styles) | anyone |
 | 8b | ~~Code Findings page~~ done | in ⭐Setup: one frame listing every item of `docs/code-findings.md` (Abdul asked, for the developers); after Table 7 so its text uses text styles | anyone |
 | 9 | ~~Audit~~ done; Foundation checkpoint with Abdul | (0 raw values, 0 unbound) + Light / Dark screenshots | anyone |
-| 10 | **Foundation checkpoint**: Abdul approves | Abdul |
+| 10 | ~~Foundation checkpoint~~ approved | - |
 | 11 | Icons, then components from the FM partials (Atoms, Molecules, Organisms, Patterns), one approval per component | after 10 |
 | 12 | Storybook, only after Abdul agrees the DS | later |
 

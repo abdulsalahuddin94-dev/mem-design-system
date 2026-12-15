@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Foundation checkpoint approved
+- Phase: Foundation
+- Tool: Claude Code
+- Abdul approved the Foundation (Dark default).
+- Storybook synced: no.
+
 ## 2026-12-15 Dark is the default mode
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

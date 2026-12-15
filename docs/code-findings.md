@@ -20,3 +20,22 @@ Decision (Abdul, 2026-12-15): the design system matches the code exactly for now
 | 14 | Shadow | One-off shadows: date-picker `0 10px 32px rgba(0,0,0,.18)`, table avatar `0 1px 4px rgba(16,30,54,.12)` | `date-picker.css`, `data-table.css` | use shadow-lg / shadow |
 | 15 | Icon color | `_PauseIcon` uses #3559E9; `_ActivateIcon` uses #1A7F4B / #E6F9F0: not in the palette | `Views/FM/Shared/Icons` | map to blue/info and green/success tokens |
 | 16 | Icon color | Status icons (Activate, Deactivate, DeleteModal, Information, WarningModal, Error, Success) and #F6F6F6 cut-outs use fixed hex, so they do not follow Dark mode | `Views/FM/Shared/Icons` | use `currentColor` or CSS variables |
+
+---
+
+# PM source findings (2026-12-15, after the source changed to the PM pages)
+The DS now follows the PM pages. Findings 1-17 above describe the Forms Management code; **the Forms Management pages as a whole must be fixed to follow the PM-based DS** (colors, radius, sizes, icons).
+
+| # | Area | Finding | Where |
+|---|---|---|---|
+| 18 | Contrast | White text on `#7E89C1` (primary buttons) is 3.4:1, fails WCAG AA for 13px text | `.btn-primary`, all PM pages |
+| 19 | Color | `Reset` (`btn-link`) is green `#7ADC9E` in Dark: Bootstrap's leftover `--bs-link-color` | `_DynamicFilter.cshtml` |
+| 20 | Color | Focus ring and `.btn-primary` shadow are Bootstrap green `rgba(34,197,94,…)`; `--bs-primary-rgb` is still 34,197,94; `link-hover-color #1B9E4B`; active border `#1DA750` | `SyntroTheme/css/bootstrap.min.css`, `app.min.css` |
+| 21 | Component | The Filter button and its count badge (`#CFB1FF`) come from the Forms Management filter, inside PM pages | PM Schedules and list pages |
+| 22 | Type | Form labels use `font-family: sans-serif !important`, not Be Vietnam Pro | `PurpleTheme.css` `.form-label` |
+| 23 | Color | Dashboard up / down numbers use `#2ECC71` / `#E74C3C`, not the status colors | PM Dashboard |
+| 24 | Color | Calendar uses FullCalendar and Bootstrap defaults (`#3498DB`, `#0D6EFD`, `#FD7E14`, `#3A4A5A`, `#E4E6EB`, `#212529`), not the DS | PM Calendar, `_PmStyles.cshtml` |
+| 25 | Color | Near-duplicates of the primary: `#7E89BF`, `#7D88C1`, `#848CC4` (links), `#868EC7`, `#878FC7` | `_PmStyles.cshtml`, `PurpleTheme.css` |
+| 26 | Color | `.form-control` Dark is `#373747` in `PurpleTheme.css`, but staging renders inputs `#25262A` and search groups `#29292F` | `PurpleTheme.css`, `darkTheme.css` |
+| 27 | Color | `body` background set three times (`#1E1E2F`, `#12131A`, `rgb(31,31,37)`); only the last wins | `PurpleTheme.css`, `darkTheme.css` |
+| 28 | Color | Leftover Bootstrap greys and blue in PM views (`#212529`, `#6C757D`, `#DEE2E6`, `#0D6EFD`) | PM views |

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Semantic in Figma
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: collection `Semantic` (Light, Dark), 70 color variables aliasing Primitives, scopes by group, Web code syntax.
+- Storybook synced: no (no Storybook yet).
+
 ## 2026-12-15 Primitives in Figma
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

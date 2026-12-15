@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (4), Abdul (Claude Code)
+- Done: Abdul approved Table 2 and decided to match the code for now. Figma: collection `Semantic` (Light / Dark), 70 aliases. Added `docs/code-findings.md` (14 items for the developers).
+- Next: Table 3 Spacing for approval. Later: `➜ Code Findings` frame in Figma (after text styles).
+
 ## 2026-12-15 (3), Abdul (Claude Code)
 - Done: Abdul chose naming A and approved Table 1. Figma: collection `Primitives` with 92 variables (81 colors + 11 alpha), read back exact.
 - Next: Table 2 Semantic for approval, then write it.

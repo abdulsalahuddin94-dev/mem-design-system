@@ -5,25 +5,26 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. Tokens are extracted and the variable map is proposed. **Nothing is in Figma yet.**
+Foundation. Table 1 (Primitives) is in Figma; Table 2 (Semantic) waits for Abdul's approval.
 
 ## Done
 - [x] Tokens extracted from FormMgmt `staging` @ `ca135b7`: `tokens/source-inventory.md` (each value with file and line), `tokens/tokens.json`.
 - [x] Variable map with 7 tables: `docs/variable-map.md`.
 - [x] Figma file "MEM Design System" checked: only a Cover page, 0 variables.
 - [x] GitHub repo (public), Salma invited with write access.
+- [x] D1 naming = A (code names), D2 Table 1 approved (Abdul).
+- [x] Figma collection `Primitives` (mode `Value`): 92 variables (81 colors + 11 alpha), scopes hidden, Web code syntax `rgb(var(--x))`, read back 92/92 exact.
 
 ## Waiting for Abdul (decisions)
 | # | Decision | Options | Status |
 |---|---|---|---|
-| D1 | Variable naming | A: code names (`primary/lighter`, `text/main-titles`, `indigo/300`), recommended / B: `color/<group>/<role>` | open |
-| D2 | Table 1 Primitives (81 colors + 11 alpha) | approve / change | open |
+| D4 | Table 2 Semantic (70, Light / Dark) and its scopes | approve / change | open |
 | D3 | Code findings (map-pin-fill raw, orange-100 is yellow, near-duplicate blues and reds, low contrast on white, font-bold not loaded) | match the code exactly and report to the developers (recommended) / fix in the DS | open |
 
 ## Next steps (in order; one table approved at a time before it is written)
 | # | Step | Who |
 |---|---|---|
-| 1 | Write Table 1 Primitives to Figma (collection `Primitives`) | after D1 + D2 |
+| 1 | ~~Table 1 Primitives~~ done | - |
 | 2 | Table 2 Semantic, Light / Dark, aliases only | approval, then anyone |
 | 3 | Table 3 Spacing | approval, then anyone |
 | 4 | Table 4 Radius + role aliases | approval, then anyone |

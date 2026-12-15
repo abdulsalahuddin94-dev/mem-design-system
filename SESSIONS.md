@@ -2,6 +2,10 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (3), Abdul (Claude Code)
+- Done: Abdul chose naming A and approved Table 1. Figma: collection `Primitives` with 92 variables (81 colors + 11 alpha), read back exact.
+- Next: Table 2 Semantic for approval, then write it.
+
 ## 2026-12-15 (2), Abdul (Claude Code)
 - Done: GitHub repo made public; Salma (`sanwartrianglz`) invited with write access; added `docs/STATUS.md` (current state, open decisions, ordered next steps) and a Start here section in `CLAUDE.md`.
 - Next: Abdul decides naming (A/B) and approves Table 1, then Primitives go into Figma.

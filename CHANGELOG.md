@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Primitives in Figma
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: collection `Primitives` (mode `Value`), 92 color variables, scopes hidden, Web code syntax. Naming A (code names).
+- Storybook synced: no (no Storybook yet).
+
 ## 2026-12-15 Intake + token extraction
 - Phase: Intake / Foundation (extraction only, no Figma writes)
 - Tool: Claude Code

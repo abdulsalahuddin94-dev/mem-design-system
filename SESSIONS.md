@@ -6,7 +6,8 @@ Shared log for Abdul and Salma. One entry per working session.
 - Done: Table 1b (14 Light primitives) and renames (indigo/200 -> purple/200, gray/950 -> gray/550) in Figma, read back 14/14; Table 2 Semantic in Figma: 25 new + 3 re-pointed (primary/default, surface/input-bg, surface/table-header-bg), read back 28/28. Note: re-pointing primary/default and surface/input-bg changes ➜ Buttons colors (lane A).
 - Then: rebind map approved; 1,390 paints rebound on 8 pages (incl. ➜ Buttons and ➜ Loading, OK given), ➜ Colors rebuilt on the PM tokens, 147 old variables deleted (13 legacy-fm kept: status icons + effect styles).
 - Then: Table 3 kept, Table 4 Radius (6.4 / 8 / 10), Table 5 Size (38, 46, 42, 48, 23; sm / xs deleted), Table 6 Typography (bold + 7 PM role text styles), Table 7 Effects (Bootstrap shadows + card + dropdown; legacy alphas deleted). Docs pages updated. Only 10 legacy-fm left (status icons).
-- Next: Abdul re-approves the PM Foundation; measure side bar glow + pill / badge line heights; Remix icons; rewrite COMPONENTS.md from the PM pages; Code Findings page.
+- Then: checked every token against staging computed styles and fixed body 12.992, title 500 vs top bar 700, nav 13 / 20, badge 9.744, small/semibold, menu-active bg, side bar glow.
+- Next: Abdul re-approves the PM Foundation; Remix icons; rewrite COMPONENTS.md from the PM pages; Code Findings page.
 
 ## 2026-12-15 (17), Abdul (Claude Code, FigCli + Claude in Chrome)
 - Abdul: Forms Management pages do not follow the DS; the source is every PM page in the sidebar. Icons: Remix Icon.

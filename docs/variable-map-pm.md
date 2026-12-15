@@ -177,6 +177,18 @@ New alpha primitives: `alpha/black-7-5` rgba(0,0,0,.075), `alpha/black-17-5` rgb
 | shadow/sidebar-glow | - | inner shadow, yellow-49 (side bar, offsets to measure) |
 Done: the last 3 `legacy-fm/alpha/*` deleted. To measure on staging: side bar glow offsets, pill and badge line heights (11 and 12 are estimates).
 
+## Staging check (2026-12-15, Salma, computed styles, Dark and Light)
+Corrections made after measuring PM Schedules on staging:
+- Body is 12.992 / 19.488 (0.812rem), not 13 / 19.5: `font-size/body`, `line-height/body` set exactly.
+- Two title styles: `topbar-title` 20 / 24 700 (H3 in the top bar) and `page-title` 20 / 24 **500** (H4 page heading).
+- `nav/medium` 13 / 20 500 (side bar items, new `font-size/nav` 13); `body/medium` 12.992 / 19.488 500 (buttons, th, sort label).
+- `badge` 9.744 / 9.744 700 (line height = size). `pill` 11 / 11 700 confirmed.
+- New `small/semibold` 11.368 / 17.052 600 (filter "Status:" label, Bootstrap `.small`).
+- New `alpha/yellow-3` + `surface/menu-active-bg` (active side bar item, both modes).
+- `shadow/sidebar-glow` inset 0 0 2 yellow-49 (Dark only). `shadow/card` is Light only (Dark: none).
+- Findings: Light page heading stays #D9E1EC (Dark color) on staging; Light subtitle is #000000; Reset link green #7ADC9E (Bootstrap leftover).
+- Not measured: form label line height (Add PM Jobs page not reached); label stays 12 / 16 500.
+
 ## Next
 - Table 3 Spacing: keep `space/*`; control padding 8.27 x 15.2 is off-scale (finding).
 - Table 4 Radius: default 6.4 (`0.4rem`) for buttons and inputs, 8 for search / filter / sort groups, 10 for side bar items, 12 for table corners and rounded-4 cards (staging check), pill.

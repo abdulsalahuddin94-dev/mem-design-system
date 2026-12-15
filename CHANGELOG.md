@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-15: Lane A components #1-5 on PM tokens (Salma for Abdul)
+- Phase: Components. Tool: Claude Code (Figma Desktop Bridge, Claude in Chrome read only on staging), Salma for Abdul (OK 2026-12-15). Status: review.
+- Navigation / Button: rebuilt, Primary / Light x Default 38 / Large 44 x Default, Hover, Focus, Disabled, Loading = 20 variants (was 30). Focus uses the hover colors + 4 px ring `border/focus-ring`; icon gap 6. Map: `docs/maps/button.md`.
+- Navigation / Icon Button: new, Top Bar 48 / Control 46 x Default, Focus = 4 variants, Icon swap.
+- Data Display / Count Badge: new page ➜ Badges & Chips; pill 16, 10 / 700 black on #CFB1FF, Count property.
+- Data Display / Spinner: kept (16, 2 px ring), arc bound to `text/body-color`, description updated.
+- Data Display / Divider: new page ➜ Divider; Horizontal / Vertical, 1 px `border/border-color`.
+- Tokens added: Semantic `primary/hover`, `surface/button-light-bg`, `surface/button-light-hover`, `border/button-light`, `border/button-light-hover`, `text/button-light`, `border/focus-ring`, `text/nav-icon`, `surface/badge-bg`, `text/on-badge`; 7 primitives (`alpha/indigo-hover-75`, `alpha/indigo-50`, `gray/570`, `gray/575`, `gray/565`, `gray/60`, `gray/70`).
+- Findings: green Bootstrap focus ring, white on primary 3.4:1, decimal button sizes, top bar radius 20 %, no hover on icon buttons (`docs/code-findings.md`).
+- Storybook synced: no
+
+## 2026-12-15: Decimals rounded to the 8-point grid (Salma)
+- Phase: Foundation. radius/default 6.4 -> 8, body 12.992 / 19.488 -> 13 / 20, badge 9.744 -> 10 / 12, small 11.368 / 17.052 -> 11 / 16, subtitle line height 16.8 -> 16. Rule in `CLAUDE.md`, decision in `docs/decisions.md`.
+- Storybook synced: no
+
+## 2026-12-15: Foundation checked against staging computed styles (Salma)
+- Phase: Foundation. Title styles split (`topbar-title` 700, `page-title` 500), `nav/medium` 13 / 20, `body/medium`, `small/semibold`, badge line height, `surface/menu-active-bg`, `shadow/sidebar-glow`. Details: Staging check in `docs/variable-map-pm.md`.
+- Storybook synced: no
+
 ## 2026-12-15: PM Tables 3-7
 - Phase: Foundation (rework). Tool: Claude Code (Figma Desktop Bridge), Salma. Radius 6.4 / 8 / 10, Size +4 / -2, Typography +9 variables +7 text styles, Effects 5 PM shadows, docs pages updated.
 - Storybook synced: no

@@ -1,10 +1,11 @@
 # Changelog
 
-## 2026-12-15: IN PROGRESS: NERA Forms Components rebuilt in MEM styling (Salma)
+## 2026-12-15: DONE (build), NERA Forms Components rebuilt in MEM styling (Salma)
 - Request (user): rebuild the NERA "📋 Forms Components" page (NERA file 5YCtOyCea8XhyiMbst0YKa, node 2625:21925) in MEM DS with MEM styling. Decision: keep the staging-built MEM versions where they overlap (Field Card, Field Type Item, Field Types Panel, Drop Zone, Setting Option, Form Settings Dialog, Tab · Count, MEM Sidebar / Nav Item / Header, Tooltip, Data Table Row); rebuild only the rest. NERA is read only.
 - Method: each NERA library component is cloned into MEM (keeps its properties), NERA Checkbox / RadioButton / Button / Link / Tooltip are swapped to MEM components, other NERA parts detached, then every color is re-bound to MEM tokens, text to MEM text styles (Be Vietnam Pro), spacing / radius to MEM variables. Converter code is saved in the file's root plugin data `nera-conv`; rebuilt components carry plugin data `nera` = NERA name.
 - Done (15): Option Row, Drop Indicator, Number Field, Linear Scale, Choice Button, Answer, Question, Field Config, Follow-up Group, Follow-up Field Card (➜ Form Fields); Days Input (➜ Form Settings); Frequency Badge, Maintenance Option, Maintenance Menu, Maintenance Select (➜ Linked Maintenance); Info Item (➜ Cards).
-- Left (7): Field Config / Follow-up, Add Field Bar (➜ Form Fields); Duration Settings, Form Settings Summary (➜ Form Settings); Jobs Table Row, PM Form Row (➜ Tables); MEM Footer (➜ Footer). Then audit, COMPONENTS.md rows, push.
+- Also done (7): Field Config Follow-up, Add Field Bar (➜ Form Fields); Duration Settings, Form Settings Summary (➜ Form Settings); Jobs Table Row, PM Form Row (➜ Tables); Navigation / Footer (➜ Footer). All 22 built.
+- NOT done yet (usage limit): screenshot review of the last 7, full audit (converter reported 1 raw color #9647FF in Duration Settings), COMPONENTS.md rows for the 22, NERA Light values check. Next person: run the audit, add the rows as `review`.
 - Tokens: 22 Semantic `fm/*` (NERA FM palette, Dark | Light), primitives in orange / blue / teal / amber / red/600 / gray/30 etc., text style text-2xs/normal.
 - Also today: Side Bar (full) review (cff0d6c); batch 8 form builder (51f594b).
 - Storybook synced: no

@@ -99,6 +99,7 @@
       "Navigation / Breadcrumb Item",
       "Data Display / Status Chip",
       "Navigation / Side Bar Item",
+      "Navigation / Side Bar",
       "Data Display / Skeleton",
       "Navigation / Tabs",
       "Navigation / Pagination",
@@ -128,7 +129,6 @@
     ],
     "next": [
       "Navigation / Stepper Step",
-      "Navigation / Side Bar",
       "Navigation / Stepper",
       "Form Elements / Multi Select",
       "Form Elements / Tab Group Input",

@@ -65,3 +65,4 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - Filter drawers: back chevron is green (#7ADC9E / #7CBAAC, .btn-link), outside the indigo theme. Search input borders differ: icon part #333547, input #7A7D8C. Drawer radius 15 (built 16).
 - Date fields: PM uses native type=date (shows "dd-----yyyy" on staging, native popup); FM uses a custom .dp-popup picker. Two date pickers in one product.
 - FM builder: inputs are 40 high on #1D1D1F (PM inputs 38 on #25262A); FM modal buttons (outlined Cancel, lilac Save, 36 high) differ from the PM Button; icon boxes radius 6 (built 8). FM radios are border-only #9797A5 (built with the PM Radio).
+- Side bar: tagline and glow line are CSS gradients (kept raw in Figma); Light sidebar measured #363A5A vs token #383C5D.

@@ -2,6 +2,7 @@
 
 ## 2026-12-15: Components batch 8, form builder (Salma)
 - Phase: Components, status review. Field Type Item, Field Card, Form Fields Builder, Form Settings Modal (➜ Form Builder), Radio Select (➜ Selects), Range Input (➜ Inputs), Upload Field (➜ Upload).
+- Navigation / Side Bar (full, ➜ Side Bar) + 8 menu icons, sidebar tokens.
 - Tokens: builder set (15 Semantic, 3 primitives), text style text-xs/normal-upper. Builder Light values not measured yet.
 - Storybook synced: no
 

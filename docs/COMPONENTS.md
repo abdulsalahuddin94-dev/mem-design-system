@@ -33,7 +33,7 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | 15 | Navigation / Stepper Step | Atom | Icon | ➜ Stepper | `Components/_Stepper.cshtml`, `css/stepper.css` | todo | |
 | 16 | Data Display / Status Chip | Atom | Icon | ➜ Badges & Chips | PM: `.badge.bg-light-subtle.fs-11.rounded-pill` (23 high) | review | Salma (for Abdul) |
 | 17b | Navigation / Side Bar Item (new, PM) | Atom | Icon | ➜ Side Bar | PM: `.startbar .nav-link` (42, radius 10, 13 / 20 500) | review | Salma (for Abdul) |
-| 17c | Navigation / Side Bar | Organism | Side Bar Item | ➜ Side Bar | PM layout `.startbar` (logo, module switcher, menu) | todo | Salma |
+| 17c | Navigation / Side Bar | Organism | Side Bar Item, Icon | ➜ Side Bar | PM layout `.startbar` (logo, tagline, active module, menu) | review | Salma |
 | 17 | Data Display / Skeleton | Atom | - | ➜ Loading | PM: `.placeholder.rounded` in `.custom-table.style-skeleton` | review | Salma (for Abdul) |
 | 18 | Navigation / Tabs | Molecule | Tab | ➜ Tabs | FM `Components/_Tabs.cshtml` (row + 1 px bottom line) | review | Salma (for Abdul) |
 | 19 | Navigation / Pagination | Molecule | Pagination Item | ➜ Pagination | PM: `.real-table-pagination` (info + ul.pagination) | review | Salma (for Abdul) |

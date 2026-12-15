@@ -5,7 +5,7 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. Tables 1-4 (Primitives, Semantic, Spacing, Radius) are in Figma; Table 5 (Size) waits for Abdul's approval.
+Foundation. Tables 1-5 (Primitives, Semantic, Spacing, Radius, Size) are in Figma; Table 6 (Typography) waits for Abdul's approval.
 
 ## Done
 - [x] Tokens extracted from FormMgmt `staging` @ `ca135b7`: `tokens/source-inventory.md` (each value with file and line), `tokens/tokens.json`.
@@ -18,11 +18,12 @@ Foundation. Tables 1-4 (Primitives, Semantic, Spacing, Radius) are in Figma; Tab
 - [x] D4 Table 2 approved. Figma collection `Semantic` (Light / Dark): 70 aliases, scopes by group, read back 70/70.
 - [x] D5 Table 3 approved. Figma collection `Spacing` (mode `Value`): 15 FLOAT variables `space/*`, scope Gap (gap and padding), code syntax = Tailwind step.
 - [x] D6 Table 4 approved. Figma collection `Radius`: 7 scale steps + 5 role aliases (`radius/role/inner, element, container, page, full`), scope Corner radius.
+- [x] D7 Table 5 approved. Figma collection `Size`: `size/control/xs 32, sm 36, base 40`, `size/icon/sm 16, base 20, lg 24`, scope Width/Height.
 
 ## Waiting for Abdul (decisions)
 | # | Decision | Options | Status |
 |---|---|---|---|
-| D7 | Table 5 Size | approve / change | open |
+| D8 | Table 6 Typography variables | approve / change | open |
 
 ## Next steps (in order; one table approved at a time before it is written)
 | # | Step | Who |
@@ -31,7 +32,7 @@ Foundation. Tables 1-4 (Primitives, Semantic, Spacing, Radius) are in Figma; Tab
 | 2 | ~~Table 2 Semantic~~ done | - |
 | 3 | ~~Table 3 Spacing~~ done | - |
 | 4 | ~~Table 4 Radius~~ done | - |
-| 5 | Table 5 Size | approval, then anyone |
+| 5 | ~~Table 5 Size~~ done | - |
 | 6 | Table 6 Typography variables (Be Vietnam Pro) | approval, then anyone |
 | 7 | Table 7 Text styles + effect styles | approval, then anyone |
 | 8 | ⭐Setup pages: ➜ Colors (swatches bound, Light / Dark frames), ➜ Typography (samples on text styles) | anyone |

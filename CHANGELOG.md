@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Size in Figma
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: collection `Size` (mode `Value`): control xs 32, sm 36, base 40; icon sm 16, base 20, lg 24.
+- Storybook synced: no.
+
 ## 2026-12-15 Radius in Figma
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

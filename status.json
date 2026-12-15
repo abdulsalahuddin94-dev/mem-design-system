@@ -15,7 +15,7 @@
   "storybook_plan": "later",
   "storybook_ask_at": "foundation-and-components-approved",
   "last_change": "2026-12-15",
-  "unsynced_entries": 15,
+  "unsynced_entries": 16,
   "unsynced_since": "2026-12-15",
   "last_storybook_sync": null,
   "mobile_setup": null,
@@ -79,7 +79,8 @@
       "W1 Foundation re-approval",
       "W2 8-point rounding",
       "W3 focus ring",
-      "W4 Button variants"
+      "W4 Button variants",
+      "W5 Light title color #2E303E (staging) vs #2C2E3C (token)"
     ],
     "review": [
       "Navigation / Button",
@@ -103,12 +104,15 @@
       "Data Display / Empty State",
       "Data Display / Dropdown Menu",
       "Data Display / Toast",
-      "Data Display / Modal"
-    ],
-    "next": [
+      "Data Display / Modal",
       "Data Display / Data Table",
       "Navigation / Page Header",
-      "Navigation / Top Bar (new, PM)"
+      "Navigation / Top Bar"
+    ],
+    "next": [
+      "Lane B: Form Elements (Checkbox, Radio, Switch, Text Input, Select, Search Input ...)",
+      "Stepper",
+      "Patterns"
     ],
     "open": [
       "Empty State: PM empty-ic.png not in Figma yet (placeholder)",

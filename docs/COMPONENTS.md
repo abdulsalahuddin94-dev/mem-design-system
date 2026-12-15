@@ -43,8 +43,9 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | 24 | Data Display / Dropdown Menu (+ Dropdown Item) | Molecule | - | ➜ Menus | PM: Bootstrap `.dropdown-menu` / `.dropdown-item` | review | Salma (for Abdul) |
 | 25 | Data Display / Toast | Molecule | Icon | ➜ Toasts | Notyf global `notyf` (success / error / warning / info, top center, 3 s) | review | Salma (for Abdul) |
 | 26 | Data Display / Modal | Organism | Icon | ➜ Modals | PM: SweetAlert2 `swal.fire` warning confirm in `ajaxhelper.js` | review | Salma (for Abdul) |
-| 27 | Data Display / Data Table | Organism | Checkbox (B), Status Chip, Dropdown Menu, Skeleton, Pagination | ➜ Tables | `css/data-table.css`, `js/data-table.js`, `js/TableSortHelper.js` | todo | |
-| 28 | Navigation / Page Header | Organism | Breadcrumb, Button, Link | ➜ Page Header | `css/fm-page.css`, `Layout/_Layout.cshtml` | todo | |
+| 27 | Data Display / Data Table (+ Table Header Cell, Table Cell) | Organism | Status Chip, Pagination | ➜ Tables | PM: `table.custom-table` + `.real-table-pagination` | review | Salma (for Abdul) |
+| 28 | Navigation / Page Header | Organism | Breadcrumb, Button | ➜ Page Header | PM title row (h4 20 / 24 500, margin 24 0 12); FM Create adds breadcrumb + actions | review | Salma (for Abdul) |
+| 28b | Navigation / Top Bar (new, PM) | Organism | Icon Button | ➜ Top Bar | PM: `.topbar` (fixed, 100 high) | review | Salma (for Abdul) |
 
 ## Lane B: ⭐Form Elements
 | # | Component (Figma name) | Tier | Depends on | Figma page | Code source | Status | Owner |

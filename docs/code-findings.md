@@ -57,3 +57,6 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - Modal (SweetAlert2): Confirm is green and Cancel red on a delete question, so red means "keep". Popup bg equals the page bg (#1F1F25) in Dark, with only the 40 % backdrop to separate it. Default SweetAlert warning colors (#F8BB86) are outside the palette.
 - Breadcrumb exists only in FM (Tailwind classes, #A0A0A0 / #DEC9FF), not in the Bootstrap PM pages.
 - Tabs: in FM code (_Tabs.cshtml) but on no staging page yet; Figma follows the NERA "Tab · Count" design. Count pill padding 1 x 5 is off the 4-grid.
+- Table: header cells pad 12 left, body cells 16, so column text does not line up. Light rows add a 5 px bottom border on top of the 8 px gap. Light header bg is a 2 % violet, unlike other Light surfaces.
+- Page title is an h4 (should be the page's main heading). Top bar side padding 27 (built 28).
+- Light title color #2E303E differs from the emphasis token #2C2E3C (W5).

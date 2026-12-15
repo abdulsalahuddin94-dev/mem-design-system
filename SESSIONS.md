@@ -2,6 +2,17 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (23), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
+- Lane A finished, measured on staging PM Schedules, audit 0 raw, status `review`:
+  - #27 Data Table (new page ➜ Tables) + Table Header Cell (First / Middle / Last) + Table Cell (Text / Link / Status x Position x Row Default / Last x State Default / Hover): 10 PM columns at 1280, rows 8 apart, row 2 hover, Pagination under it.
+  - #28 Page Header (new page ➜ Page Header): title; Show Breadcrumb + Show Actions (Cancel Light + Primary) for create pages. Search / filter toolbar left to lane B (Search Input).
+  - #28b Top Bar (new, page ➜ Top Bar): menu button, module title + tagline, clock, theme toggle, user button.
+- Icons added: Icon / Menu (iconoir-menu-scale), Icon / Moon.
+- Token fixes to match staging Light: `surface/table-header-bg` Light -> rgba(109,26,255,.02) (was #F4F6F9), `surface/topbar-bg` Light -> #F4F4F4 (was #F7F7F7). New `surface/table-row-hover`, text style `small/medium`.
+- Salma: all section backgrounds -> #484853 (canvas color, not a token); Button, Icon Button, Link and Spinner now each sit in a section.
+- Not changed, logged: Light title color staging #2E303E vs token #2C2E3C (`text/emphasis-color`, used widely: Abdul to decide).
+- Modal note (Salma asked): measured by running the shared `ajaxhelper.js` swal.fire in the console on PM Schedules; no PM page with a delete button found.
+
 ## 2026-12-15 (22), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
 - Salma asked to build the skipped ones too. Breadcrumb found on the FM Create page (staging); Tabs are on no staging page (FM code only), to read from the Forms Management Figma "Tab · Count" next.
 - Built, audit 0 raw, status `review`:

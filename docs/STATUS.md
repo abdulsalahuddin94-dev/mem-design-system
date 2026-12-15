@@ -26,11 +26,12 @@ Last update: 2026-12-15, Salma (Claude Code).
 > - Session 20: #6 Tooltip, #11 Link, #16 Status Chip, Side Bar Item (new, PM), and lane B #10 Chip, all `review`.
 > - Session 21: #13 + #19 Pagination, #17 Skeleton, #22 Stat Card, #23 Empty State, #24 Dropdown Menu, all `review`. Tabs and Breadcrumb skipped (not on PM pages).
 > - Session 22: #14 + #20 Breadcrumb (from the FM Create page), #25 Toast, #26 Modal, #12 + #18 Tabs (from the FM Figma design), all `review`.
+> - Session 23: lane A done: #27 Data Table, #28 Page Header, Top Bar (new), all `review`. Section backgrounds now #484853.
 >
 > **4. Your next steps**
 > 1. Review and approve the 4 decisions in "Waiting for Abdul" below (or tell Salma what to change).
 > 2. Review components #1-5 in Figma -> set them `done` in `docs/COMPONENTS.md`.
-> 3. Then, in order: Remix icons (replaces ➜ Icons, removes the last `legacy-fm`), rewrite `docs/COMPONENTS.md` from the PM pages (still the FM list), continue lane A (Data Table, Page Header, Top Bar), rewrite ➜ Code Findings, add the new component tokens to ➜ Colors.
+> 3. Then, in order: Remix icons (replaces ➜ Icons, removes the last `legacy-fm`), rewrite `docs/COMPONENTS.md` from the PM pages (still the FM list), lane A is done; next: lane B Form Elements (Checkbox, Radio, Switch, inputs ...), Stepper, Patterns, rewrite ➜ Code Findings, add the new component tokens to ➜ Colors.
 >
 > Not measured yet: form label line height (Add PM Jobs page), kept 12 / 16.
 

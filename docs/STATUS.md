@@ -5,7 +5,7 @@ Update this file at the end of every step (and add an entry to `SESSIONS.md`). N
 Last update: 2026-12-15, Abdul (Claude Code).
 
 ## Current phase
-Foundation. Tables 1-6 (all variable collections) are in Figma; Table 7 (text and effect styles) waits for Abdul's approval.
+Foundation. All 7 tables are in Figma (variables, text styles, effect styles). Next: the ⭐Setup pages.
 
 ## Done
 - [x] Tokens extracted from FormMgmt `staging` @ `ca135b7`: `tokens/source-inventory.md` (each value with file and line), `tokens/tokens.json`.
@@ -20,11 +20,11 @@ Foundation. Tables 1-6 (all variable collections) are in Figma; Table 7 (text an
 - [x] D6 Table 4 approved. Figma collection `Radius`: 7 scale steps + 5 role aliases (`radius/role/inner, element, container, page, full`), scope Corner radius.
 - [x] D7 Table 5 approved. Figma collection `Size`: `size/control/xs 32, sm 36, base 40`, `size/icon/sm 16, base 20, lg 24`, scope Width/Height.
 - [x] D8 Table 6 approved. Figma collection `Typography`: `font-family/sans` Be Vietnam Pro, `font-weight/light, normal, medium, semibold`, `font-size/*` + `line-height/*` for xs, sm, base, lg, xl, 2xl. No bold (not loaded). Added `font-size/body` 13 + `line-height/body` 19.5 (Bootstrap body default, Abdul: stay with the code; easy to remove later).
+- [x] D9 Table 7 approved. 12 text styles (`text-2xl/semibold` ... `text-xs/normal`, `body/normal`), each with family, weight, size and line height bound to Typography variables; 4 effect styles (`shadow/default, md, lg, topbar-dropdown`) with colors bound to alpha Primitives.
 
 ## Waiting for Abdul (decisions)
 | # | Decision | Options | Status |
 |---|---|---|---|
-| D9 | Table 7 text styles + effect styles | approve / change | open |
 
 ## Next steps (in order; one table approved at a time before it is written)
 | # | Step | Who |
@@ -35,7 +35,7 @@ Foundation. Tables 1-6 (all variable collections) are in Figma; Table 7 (text an
 | 4 | ~~Table 4 Radius~~ done | - |
 | 5 | ~~Table 5 Size~~ done | - |
 | 6 | ~~Table 6 Typography~~ done | - |
-| 7 | Table 7 Text styles + effect styles | approval, then anyone |
+| 7 | ~~Table 7 styles~~ done | - |
 | 8 | ⭐Setup pages: ➜ Colors (swatches bound, Light / Dark frames), ➜ Typography (samples on text styles) | anyone |
 | 8b | Page `➜ Code Findings` in ⭐Setup: one frame listing every item of `docs/code-findings.md` (Abdul asked, for the developers); after Table 7 so its text uses text styles | anyone |
 | 9 | Audit (0 raw values, 0 unbound) + Light / Dark screenshots | anyone |

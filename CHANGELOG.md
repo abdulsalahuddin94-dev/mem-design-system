@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 Text and effect styles in Figma
+- Phase: Foundation
+- Tool: Claude Code (FigCli Yolo)
+- Figma: 12 text styles bound to Typography variables; 4 effect styles with colors bound to alpha Primitives.
+- Storybook synced: no.
+
 ## 2026-12-15 Body text size
 - Phase: Foundation
 - Tool: Claude Code (FigCli Yolo)

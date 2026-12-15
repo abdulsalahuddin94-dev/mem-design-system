@@ -15,7 +15,7 @@
   "storybook_plan": "later",
   "storybook_ask_at": "foundation-and-components-approved",
   "last_change": "2026-12-15",
-  "unsynced_entries": 16,
+  "unsynced_entries": 17,
   "unsynced_since": "2026-12-15",
   "last_storybook_sync": null,
   "mobile_setup": null,
@@ -89,6 +89,9 @@
       "Data Display / Spinner",
       "Data Display / Divider",
       "Data Display / Tooltip",
+      "Form Elements / Checkbox",
+      "Form Elements / Radio",
+      "Form Elements / Switch",
       "Form Elements / Chip",
       "Navigation / Link",
       "Navigation / Tab",
@@ -107,10 +110,12 @@
       "Data Display / Modal",
       "Data Display / Data Table",
       "Navigation / Page Header",
-      "Navigation / Top Bar"
+      "Navigation / Top Bar",
+      "Form Elements / Text Input",
+      "Form Elements / Select Input"
     ],
     "next": [
-      "Lane B: Form Elements (Checkbox, Radio, Switch, Text Input, Select, Search Input ...)",
+      "Lane B: Multi Select, Radio Select, Date Input, Date Picker, Range Input, Tab Group Input, Search Input ...",
       "Stepper",
       "Patterns"
     ],

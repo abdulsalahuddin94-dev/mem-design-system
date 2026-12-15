@@ -27,6 +27,7 @@ Last update: 2026-12-15, Salma (Claude Code).
 > - Session 21: #13 + #19 Pagination, #17 Skeleton, #22 Stat Card, #23 Empty State, #24 Dropdown Menu, all `review`. Tabs and Breadcrumb skipped (not on PM pages).
 > - Session 22: #14 + #20 Breadcrumb (from the FM Create page), #25 Toast, #26 Modal, #12 + #18 Tabs (from the FM Figma design), all `review`.
 > - Session 23: lane A done: #27 Data Table, #28 Page Header, Top Bar (new), all `review`. Section backgrounds now #484853.
+> - Session 24: lane B started: #7 Checkbox, #8 Radio, #9 Switch, #29 Text Input, #30 Select Input, all `review`. Label style now 12 / 18 (measured).
 >
 > **4. Your next steps**
 > 1. Review and approve the 4 decisions in "Waiting for Abdul" below (or tell Salma what to change).

@@ -60,3 +60,5 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - Table: header cells pad 12 left, body cells 16, so column text does not line up. Light rows add a 5 px bottom border on top of the 8 px gap. Light header bg is a 2 % violet, unlike other Light surfaces.
 - Page title is an h4 (should be the page's main heading). Top bar side padding 27 (built 28).
 - Light title color #2E303E differs from the emphasis token #2C2E3C (W5).
+- Inputs and selects: no focus style (border and shadow unchanged) and no disabled style. Light input border stays #333547 (dark). Checked checkbox in Dark keeps the dark box with only an indigo border.
+- Radios: FM Form settings use native radios (accent-color #DEC9FF) instead of the Bootstrap .form-check-input used by PM checkboxes. No switch on any staging page.

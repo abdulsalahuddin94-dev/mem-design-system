@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15: Components batch 6, lane B (Salma)
+- Phase: Components, status review. Checkbox, Radio, Switch, Text Input, Select Input (pages ➜ Checkbox, ➜ Radio, ➜ Switch, ➜ Inputs).
+- Tokens: 5 Semantic, 3 primitives, line-height/label 18; text style label 12/16 -> 12/18 (measured on staging).
+- Storybook synced: no
+
 ## 2026-12-15: Components batch 5, lane A done (Salma for Abdul)
 - Phase: Components, status review. Data Table + Table Header Cell + Table Cell (➜ Tables), Page Header (➜ Page Header), Top Bar (➜ Top Bar, new). Icons Menu + Moon.
 - Tokens: surface/table-header-bg Light and surface/topbar-bg Light corrected to staging; new surface/table-row-hover, small/medium. Sections #484853; Buttons page and Spinner wrapped in sections.

@@ -18,9 +18,9 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | 4 | Data Display / Spinner | Atom | A | - | ⭐Data Display ➜ Loading | PM: Bootstrap `.spinner-border-sm` (16, ring 2.5 currentColor) | review | Salma (for Abdul) |
 | 5 | Data Display / Divider | Atom | A | - | ⭐Data Display ➜ Divider | PM: 1 px `var(--bs-border-color)` (table rows, borders) | review | Salma (for Abdul) |
 | 6 | Data Display / Tooltip | Atom | A | - | ⭐Data Display ➜ Tooltips | PM: Bootstrap `.tooltip-inner` (inverted, 12 / 18, 6 x 12, 90 %) | review | Salma (for Abdul) |
-| 7 | Form Elements / Checkbox | Atom | B | Icon | ⭐Form Elements ➜ Checkbox & Radio | `js/CheckboxInput.js` | todo | |
-| 8 | Form Elements / Radio | Atom | B | - | ⭐Form Elements ➜ Checkbox & Radio | `js/RadioButtonInput.js` | todo | |
-| 9 | Form Elements / Switch | Atom | B | - | ⭐Form Elements ➜ Switch | `Components/Form/_SwitchInput.cshtml` | todo | |
+| 7 | Form Elements / Checkbox | Atom | - | ➜ Checkbox | PM filter lists: Bootstrap `.form-check-input` | review | Salma |
+| 8 | Form Elements / Radio | Atom | - | ➜ Radio | Bootstrap radio with the PM CSS (FM uses native radios) | review | Salma |
+| 9 | Form Elements / Switch | Atom | - | ➜ Switch | Bootstrap `.form-switch` with the PM CSS (on no staging page) | review | Salma |
 | 10 | Form Elements / Chip | Atom | B | Icon | ⭐Form Elements ➜ Chips | PM: applied filter `.badge.rounded-pill.bg-light` + × | review | Salma |
 
 ## Lane A: ⭐Navigation + ⭐Data Display
@@ -50,8 +50,8 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 ## Lane B: ⭐Form Elements
 | # | Component (Figma name) | Tier | Depends on | Figma page | Code source | Status | Owner |
 |---|---|---|---|---|---|---|---|
-| 29 | Form Elements / Text Input | Molecule | Icon | ➜ Inputs | `Components/Form/_TextInput.cshtml` | todo | |
-| 30 | Form Elements / Select Input | Molecule | Icon, Dropdown Menu (A) | ➜ Selects | `Components/Form/_SelectInput.cshtml`, `js/SelectInput.js`, `js/select-input-global.js` | todo | |
+| 29 | Form Elements / Text Input | Atom | - | ➜ Inputs | Bootstrap `.form-label` + `.form-control` (PM CSS) | review | Salma |
+| 30 | Form Elements / Select Input | Atom | Icon | ➜ Inputs | Bootstrap `.form-select` (PM CSS) | review | Salma |
 | 31 | Form Elements / Multi Select | Molecule | Checkbox, Chip, Select Input | ➜ Selects | `js/SelectCheckboxInput.js`, `js/ChipsSelectCheckboxInput.js` | todo | |
 | 32 | Form Elements / Radio Select | Molecule | Radio, Select Input | ➜ Selects | `js/RadioSelectInput.js`, `js/RadioSelectCheckboxInput.js` | todo | |
 | 33 | Form Elements / Date Input | Molecule | Icon, Text Input | ➜ Date Picker | `Components/Form/_DateInput.cshtml` | todo | |

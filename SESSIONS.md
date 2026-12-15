@@ -2,6 +2,15 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (24), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
+- Lane B started, 5 Form Elements, audit 0 raw, status `review`, new pages under ⭐Form Elements:
+  - #7 Checkbox (➜ Checkbox): measured in the PM Sectors filter panel (opened only to look). Checked x Default / Focus / Disabled.
+  - #8 Radio (➜ Radio) and #9 Switch (➜ Switch): no PM page has them; rendered Bootstrap's own markup on the PM page with its real CSS and measured it (FM Form settings use native radios, accent #DEC9FF).
+  - #29 Text Input + #30 Select Input (➜ Inputs): Bootstrap .form-control / .form-select with the PM CSS; label above, 8 apart; Placeholder / Filled.
+- Tokens: `surface/check-bg`, `surface/check-bg-checked`, `surface/switch-knob-off`, `border/input`, `text/placeholder`; 3 primitives. Foundation open item closed: text style `label` line height measured 18 (was 16), new `line-height/label`.
+- Findings: inputs have no focus and no disabled change; Light input border stays #333547; Dark checked checkbox keeps the dark box.
+- Next: Multi Select, Radio Select, Date Input, Date Picker, Range Input ...
+
 ## 2026-12-15 (23), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
 - Lane A finished, measured on staging PM Schedules, audit 0 raw, status `review`:
   - #27 Data Table (new page ➜ Tables) + Table Header Cell (First / Middle / Last) + Table Cell (Text / Link / Status x Position x Row Default / Last x State Default / Hover): 10 PM columns at 1280, rows 8 apart, row 2 hover, Pagination under it.

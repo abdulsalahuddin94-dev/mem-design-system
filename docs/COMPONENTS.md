@@ -15,7 +15,7 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | 1 | Navigation / Button | Atom | A | Icon | ⭐Navigation ➜ Buttons | PM: Bootstrap `.btn-primary`, `.btn-light` (map: `docs/maps/button.md`) | review | Salma (for Abdul, OK 2026-12-15) |
 | 2 | Navigation / Icon Button | Atom | A | Icon | ⭐Navigation ➜ Buttons | PM: `.topbar .nav-icon` (48, radius 20%), sort `.btn.bg-light.rounded-3` (46) | review | Salma (for Abdul) |
 | 3 | Data Display / Count Badge | Atom | A | - | ⭐Data Display ➜ Badges & Chips | PM: filter count `.badge.rounded-pill.text-black` bg #CFB1FF | review | Salma (for Abdul) |
-| 4 | Data Display / Spinner | Atom | A | - | ⭐Data Display ➜ Loading | `crms-spinner`, `js-btn-spinner` | todo | |
+| 4 | Data Display / Spinner | Atom | A | - | ⭐Data Display ➜ Loading | PM: Bootstrap `.spinner-border-sm` (16, ring 2.5 currentColor) | review | Salma (for Abdul) |
 | 5 | Data Display / Divider | Atom | A | - | ⭐Data Display ➜ Divider | `border-border` lines | todo | |
 | 6 | Data Display / Tooltip | Atom | A | - | ⭐Data Display ➜ Tooltips | `js/TooltipHelper.js`, `helpers/truncation-tooltip.js` | todo | |
 | 7 | Form Elements / Checkbox | Atom | B | Icon | ⭐Form Elements ➜ Checkbox & Radio | `js/CheckboxInput.js` | todo | |

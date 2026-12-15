@@ -6,6 +6,7 @@ Shared log for Abdul and Salma. One entry per working session.
 - Navigation / Button rebuilt on PM tokens (review): Primary / Light x Default 38 / Large 44 x 5 states = 20 variants; 7 new Semantic + 7 primitives (button hover, Light button, focus ring); audit 0 raw. Focus ring = 4px outside stroke `border/focus-ring` (code: Bootstrap green, finding); Focus uses the hover colors (`.btn:focus-visible`).
 - Navigation / Icon Button (review): Top Bar 48 / Control 46 x Default / Focus = 4 variants, Icon swap; new `text/nav-icon` (#A1A8BD / #96A0B5). Code has no hover style for these.
 - Data Display / Count Badge (review): new page ➜ Badges & Chips; pill 16 high (staging 16.5), 10 / 700 black on #CFB1FF; Count text property; new `surface/badge-bg`, `text/on-badge`.
+- Data Display / Spinner (review): kept (16, 270 deg ring 2), arc bound to `text/body-color`, description from `.spinner-border-sm`. Button icon gap set to 6 (`me-1` on staging).
 
 ## 2026-12-15 (18), Salma (Claude Code, Figma Desktop Bridge)
 - Done: Table 1b (14 Light primitives) and renames (indigo/200 -> purple/200, gray/950 -> gray/550) in Figma, read back 14/14; Table 2 Semantic in Figma: 25 new + 3 re-pointed (primary/default, surface/input-bg, surface/table-header-bg), read back 28/28. Note: re-pointing primary/default and surface/input-bg changes ➜ Buttons colors (lane A).

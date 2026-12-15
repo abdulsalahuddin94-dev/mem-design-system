@@ -27,3 +27,12 @@ Read only. Signed in with the staging development user picker, theme switched on
 | btn-primary (New PM) | #7E89C1 / #FFFFFF | same | radius 6.4, h 38, pad 8.27 15.2, 500 |
 | btn-light | #303231 / #F4F6F9 / #2B2D3B | #F4F6F9 / #000000 | radius 8, 600 |
 | footer | #1F1F25 | #F0F0F0 | |
+
+# Other PM pages (2026-12-15, read only, Dark and Light)
+Colors not already in the PM Schedules table, per page (count of elements):
+- **Dashboard:** KPI cards `rounded-4` with border #A7B0C1 @17% (Light), card header #868EC7 @1% (Dark) / #A7B0C1 @17% (Light), success icon circle #22C5AD @10%, module box #FFFFFF @3% with yellow border #F6F127 @25%, module icon #725EE0 @15%, progress #2B2E3F / #EAEFF5 with bar #878FC7 and #C3C3C3, KPI up / down text #2ECC71 / #E74C3C, title line #1E1E24 with border #DDDDDD.
+- **Classifications:** table header Light #6D1AFF @2%; row actions edit #515B92 (Light), delete #E46962 (Dark) / #ED1D4E (Light).
+- **Types, Doc Types:** nothing new (same as Schedules).
+- **Calendar:** FullCalendar defaults, not on the DS: borders #3A4A5A / #DEE2E6, buttons text #E4E6EB / #212529, day headers #8C8FC3 @16%, more link #3498DB / #0D6EFD, events #FD7E14 and #6C757D, checkbox #373747.
+- **Add PM Jobs (form):** inputs and Select2 #25262A / #F5F5F5, border #333547 / #E2E7F1, radius 6.4, height 38, padding 8.27 x 15.2; labels 12 / 500 in `sans-serif` (not Be Vietnam Pro) #9797A5 / #656D9A; card `rounded-4` border #FFFFFF @28% (Dark).
+- **Active / Completed / All Jobs:** same as Schedules.

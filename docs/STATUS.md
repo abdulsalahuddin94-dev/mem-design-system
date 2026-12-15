@@ -13,7 +13,8 @@ Last update: 2026-12-15, Salma (Claude Code).
 > - **Done (Salma, 2026-12-15):** rebind map approved and applied on every page (incl. ➜ Buttons, ➜ Loading with OK), ➜ Colors rebuilt, 147 old variables deleted. Audit: 0 raw colors on doc pages (Icons 4 raw = known findings #15, Cover 7 raw). Kept: 13 `legacy-fm/*` (status icons, effect styles).
 > - **Done:** Table 3 (no change) and Table 4 Radius written.
 > - **Done (Salma, 2026-12-15):** Tables 5 Size, 6 Typography, 7 Effects written; ➜ Colors, ➜ Typography, ➜ Shadows, ➜ Corner Radius pages updated. PM Foundation tokens complete and checked against staging computed styles (see Staging check in `docs/variable-map-pm.md`).
-> - **Next step:** Foundation re-approval by Abdul (lifts the component hold), replace the icons with Remix Icon (Abdul 12:57), rebuild Button and Spinner on the new tokens, rewrite the component tracker from the PM pages, rewrite ➜ Code Findings (FM pages must be fixed + Bootstrap leftovers + Calendar).
+> - **Components (Salma for Abdul, OK 2026-12-15):** lane A #1 Button, #2 Icon Button, #3 Count Badge, #4 Spinner, #5 Divider built on PM tokens, in `review`.
+> - **Next step:** Abdul reviews #1-5; continue lane A (Tooltip, Link, Status Chip, side bar item); replace the icons with Remix Icon (Abdul 12:57), rebuild Button and Spinner on the new tokens, rewrite the component tracker from the PM pages, rewrite ➜ Code Findings (FM pages must be fixed + Bootstrap leftovers + Calendar).
 
 ## Current phase
 Foundation. **Foundation approved (Abdul, 2026-12-15).** Icons done (➜ Icons). Next: components, in two lanes (`docs/COMPONENTS.md`, 47 components; recipe `docs/COMPONENT_RECIPE.md`). Lane A Abdul, lane B Salma. First: Button (map sent to Abdul). Open: 3 icon colors not in the palette (findings #15).

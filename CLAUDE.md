@@ -2,7 +2,14 @@
 
 Design system for MEM (Forms management), the parent of the Cost Module. Close to the Nera DS, but with its own colors, radius, spacing and font sizes. Web only, LTR, English UI, Light and Dark.
 
-Team: Abdul (owner) and Salma. Any AI tool or person picking this up reads this file, then `SESSIONS.md` (newest first), then `status.json`.
+Team: Abdul (owner) and Salma.
+
+## Start here (every session, any person or AI tool)
+1. `git pull --rebase`.
+2. Read `docs/STATUS.md`: where we are, open decisions, the ordered next steps and who does each.
+3. Read the newest entry in `SESSIONS.md`.
+4. Tell the user in 2-3 lines what is done and what is next, then continue from the first open step. Never redo a step marked done.
+5. When you finish a step: update `docs/STATUS.md`, add a `SESSIONS.md` entry, commit and push to `main`.
 
 ## Source of truth
 - The only source is the FormMgmt code (local repo `My Projects/MEM Portal/FormMgmt`, branch `staging`). It is read only: never edit it.

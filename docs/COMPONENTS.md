@@ -29,20 +29,20 @@ Total: **47** = 17 Atoms, 20 Molecules, 8 Organisms, 2 Patterns. Lane A: 24 (6 s
 | 11 | Navigation / Link | Atom | Icon | ➜ Buttons | PM: table link `.fw-semibold` #848CC4, Reset `.btn-link` | review | Salma (for Abdul) |
 | 12 | Navigation / Tab (not on PM pages: skipped 2026-12-15) | Atom | Count Badge | ➜ Tabs | `Components/_Tabs.cshtml`, `js/tabs.js` | todo | |
 | 13 | Navigation / Pagination Item | Atom | - | ➜ Pagination | PM: `.page-item .page-link` (6 x 12, border, joined) | review | Salma (for Abdul) |
-| 14 | Navigation / Breadcrumb Item (not on PM pages: skipped) | Atom | Icon | ➜ Breadcrumb | `Components/_Breadcrumb.cshtml` | todo | |
+| 14 | Navigation / Breadcrumb Item | Atom | - | ➜ Breadcrumb | FM Create page: `a.!text-description` / `span.text-primary.font-medium` (14 / 20) | review | Salma (for Abdul) |
 | 15 | Navigation / Stepper Step | Atom | Icon | ➜ Stepper | `Components/_Stepper.cshtml`, `css/stepper.css` | todo | |
 | 16 | Data Display / Status Chip | Atom | Icon | ➜ Badges & Chips | PM: `.badge.bg-light-subtle.fs-11.rounded-pill` (23 high) | review | Salma (for Abdul) |
 | 17b | Navigation / Side Bar Item (new, PM) | Atom | Icon | ➜ Side Bar | PM: `.startbar .nav-link` (42, radius 10, 13 / 20 500) | review | Salma (for Abdul) |
 | 17 | Data Display / Skeleton | Atom | - | ➜ Loading | PM: `.placeholder.rounded` in `.custom-table.style-skeleton` | review | Salma (for Abdul) |
 | 18 | Navigation / Tabs (not on PM pages: skipped) | Molecule | Tab | ➜ Tabs | `Components/_Tabs.cshtml` | todo | |
 | 19 | Navigation / Pagination | Molecule | Pagination Item | ➜ Pagination | PM: `.real-table-pagination` (info + ul.pagination) | review | Salma (for Abdul) |
-| 20 | Navigation / Breadcrumb (not on PM pages: skipped) | Molecule | Breadcrumb Item | ➜ Breadcrumb | `Components/_Breadcrumb.cshtml` | todo | |
+| 20 | Navigation / Breadcrumb | Molecule | Breadcrumb Item, Icon | ➜ Breadcrumb | FM: `nav.flex.items-center` gap 4 + `fa-chevron-right text-xs` | review | Salma (for Abdul) |
 | 21 | Navigation / Stepper | Molecule | Stepper Step | ➜ Stepper | `Components/_Stepper.cshtml`, `js/stepper.js` | todo | |
 | 22 | Data Display / Stat Card | Molecule | Icon | ➜ Cards | PM dashboard: `.card.rounded-3.bg-light > .card-body.p-2` | review | Salma (for Abdul) |
 | 23 | Data Display / Empty State | Molecule | Illustration | ➜ Empty States | PM: "No Data available" row + `empty-ic.png` | review | Salma (for Abdul) |
 | 24 | Data Display / Dropdown Menu (+ Dropdown Item) | Molecule | - | ➜ Menus | PM: Bootstrap `.dropdown-menu` / `.dropdown-item` | review | Salma (for Abdul) |
-| 25 | Data Display / Toast | Molecule | Status Icon, Icon Button | ➜ Toasts | toast in `GeneralStyle.css` / `fm-page.css` | todo | |
-| 26 | Data Display / Modal | Organism | Status Icon, Button, Icon Button | ➜ Modals | `_ConfirmModal`, `_ActionConfirmModal`, `_DeleteConfirmModal`, `_ErrorModal`, `js/ModalHelper.js` (one component, Type variant) | todo | |
+| 25 | Data Display / Toast | Molecule | Icon | ➜ Toasts | Notyf global `notyf` (success / error / warning / info, top center, 3 s) | review | Salma (for Abdul) |
+| 26 | Data Display / Modal | Organism | Icon | ➜ Modals | PM: SweetAlert2 `swal.fire` warning confirm in `ajaxhelper.js` | review | Salma (for Abdul) |
 | 27 | Data Display / Data Table | Organism | Checkbox (B), Status Chip, Dropdown Menu, Skeleton, Pagination | ➜ Tables | `css/data-table.css`, `js/data-table.js`, `js/TableSortHelper.js` | todo | |
 | 28 | Navigation / Page Header | Organism | Breadcrumb, Button, Link | ➜ Page Header | `css/fm-page.css`, `Layout/_Layout.cshtml` | todo | |
 

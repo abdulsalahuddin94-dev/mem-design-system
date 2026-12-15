@@ -2,6 +2,16 @@
 
 Shared log for Abdul and Salma. One entry per working session.
 
+## 2026-12-15 (22), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
+- Salma asked to build the skipped ones too. Breadcrumb found on the FM Create page (staging); Tabs are on no staging page (FM code only), to read from the Forms Management Figma "Tab · Count" next.
+- Built, audit 0 raw, status `review`:
+  - #14 Breadcrumb Item + #20 Breadcrumb (new page ➜ Breadcrumb): Link / Current, chevron 12.
+  - #25 Toast (new page ➜ Toasts): Notyf Success / Danger / Warning / Info, measured on the live `notyf` instance (shown locally, nothing saved).
+  - #26 Modal (new page ➜ Modals): SweetAlert2 delete confirmation + example on the overlay (shown locally, nothing saved).
+- New icons: Icon / Chevron Right, Icon / Close (Font Awesome 6 Solid, same build as Chevron Down).
+- Tokens: 14 Semantic (toast, overlay, modal, alert, breadcrumb), 12 primitives, radius/xs 2, radius/sm 4, radius/popup 5, effect shadow/toast, text style modal/text.
+- Next: Tabs (#12, #18), Data Table, Page Header, Top Bar.
+
 ## 2026-12-15 (21), Salma (Claude Code, Figma Desktop Bridge + Claude in Chrome)
 - Tabs and Breadcrumb are not on the PM pages (FM only): skipped. Built instead, measured on staging, audit 0 raw, status `review`:
   - #13 Pagination Item + #19 Pagination (new page ➜ Pagination): joined group, First / Middle / Last x Default / Hover / Active / Disabled; info text left.

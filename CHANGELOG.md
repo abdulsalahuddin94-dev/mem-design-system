@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15: Components batch 4 (Salma for Abdul)
+- Phase: Components, status review. Breadcrumb Item + Breadcrumb (➜ Breadcrumb), Toast (➜ Toasts), Modal (➜ Modals). Icons Chevron Right + Close. Tokens: 14 Semantic, 12 primitives, 3 radius, shadow/toast, modal/text.
+- Storybook synced: no
+
 ## 2026-12-15: Components batch 3 (Salma for Abdul)
 - Phase: Components, status review. Pagination Item + Pagination (➜ Pagination), Skeleton (➜ Loading), Stat Card (➜ Cards), Empty State (➜ Empty States), Dropdown Menu + Item (➜ Menus). Tabs / Breadcrumb skipped (not on PM pages). Tokens: 9 Semantic, 9 primitives, 4 text styles.
 - Storybook synced: no

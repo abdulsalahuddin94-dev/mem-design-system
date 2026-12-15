@@ -52,3 +52,7 @@ The DS now follows the PM pages. Findings 1-17 above describe the Forms Manageme
 - Dashboard Active tile: success-green circle with a primary icon and number (other tiles match circle and icon).
 - Stat label Light color is #000000 while the table subtitle uses #94A3B8: two muted text colors.
 - Decimal sizes rounded: stat number line height 19.2 -> 20, empty title 15.59 -> 16, skeleton 1em -> 12, page link 33.1 -> 32.
+- Toast (Notyf): white text on success #28A745 is 3.1:1 and on info #17A2B8 3.0:1 (below 4.5). Toast greens/reds differ from the app's status colors (#22C5AD / #EF4D56).
+- Toast padding 17 x 15 and radius 2 are off the 4-grid (built 16 x 16, radius 2 kept).
+- Modal (SweetAlert2): Confirm is green and Cancel red on a delete question, so red means "keep". Popup bg equals the page bg (#1F1F25) in Dark, with only the 40 % backdrop to separate it. Default SweetAlert warning colors (#F8BB86) are outside the palette.
+- Breadcrumb exists only in FM (Tailwind classes, #A0A0A0 / #DEC9FF), not in the Bootstrap PM pages.

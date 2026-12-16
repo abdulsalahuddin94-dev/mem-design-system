@@ -90,6 +90,6 @@ Components (lane A #1-5 in review). PM Foundation complete, waiting for Abdul's 
 ## How to work on it
 - **Figma file:** "MEM Design System", key `EOMftMoaAlWuwktbaulLdF` (https://www.figma.com/design/EOMftMoaAlWuwktbaulLdF). Pages: Cover, ⭐Setup (foundations and docs), ⭐Form Elements, ⭐Navigation, ⭐Data Display.
 - **Figma tools:** any of FigCli in Yolo mode (`FIGMA_FILE="MEM Design System"`), the Figma Desktop Bridge (figma-console-mcp), or Figma's official MCP. Check the file name / key before the first write.
-- **Source code:** FormMgmt (Azure DevOps repo, branch `staging`). On Abdul's machine: `My Projects/MEM Portal/FormMgmt`. Read only, never edited. Token files: `MEM.Extra.UI/wwwroot/StaticFiles/MEM/Shared/Modules/FM/lib/tailwind-css/css/colors.css` and `.../js/tailwind.config.js`. You do not need the code to continue the Foundation: every value is already in `tokens/`.
+- **Source:** the PM pages on staging (below), measured in `audits/staging-capture/`. The FormMgmt code (developers' Azure DevOps repo, on Abdul's machine only) is not needed to continue.
 - **Staging (look only):** https://nera-mem-mvc-staging.runasp.net/MEMPortal/Pm?statusId=1
 - **Workflow:** Atomica Studio (https://github.com/abdulsalahuddin94-dev/atomica-design-to-app). Its rules that matter here are copied in `CLAUDE.md`.

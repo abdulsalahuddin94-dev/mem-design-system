@@ -16,9 +16,8 @@ Team: Abdul (owner) and Salma.
 6. When you finish a step: update `docs/STATUS.md`, add a `SESSIONS.md` entry, commit and push to `main`.
 
 ## Source of truth
-- The only source is the FormMgmt code (local repo `My Projects/MEM Portal/FormMgmt`, branch `staging`). It is read only: never edit it.
-- Token files there: `MEM.Extra.UI/wwwroot/StaticFiles/MEM/Shared/Modules/FM/lib/tailwind-css/css/colors.css` and `.../js/tailwind.config.js`; font from `SyntroTheme/css/bootstrap.min.css`.
-- Staging (visual reference only, never a source): https://nera-mem-mvc-staging.runasp.net/MEMPortal/Pm?statusId=1
+- **Source = the PM pages on staging (Abdul, 2026-12-15):** https://nera-mem-mvc-staging.runasp.net/MEMPortal/Pm?statusId=1 and every page in its left side bar, Dark and Light. Measured values: `audits/staging-capture/` and `docs/variable-map-pm.md`. Forms Management pages are not the DS (they must be fixed to follow it).
+- **You do not need the FormMgmt code or Azure DevOps.** FormMgmt is the developers' app repo (on Azure DevOps); it was the first source and is only on Abdul's machine, read only. Never ask for it or a clone link to continue.
 - Values are copied exactly, except decimals: rounded to the 8-point grid (Salma 2026-12-15; line heights and radius to multiples of 4, font sizes to whole numbers). Other off-scale values are listed as findings, never snapped.
 
 ## Files
